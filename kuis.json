@@ -1,0 +1,25 @@
+{
+  "versi_kuis": 1,
+  "kumpulan_soal": [
+    {
+      "pertanyaan": "Gimana cara lu ngabisin waktu weekend ideal?",
+      "jawaban": [
+        {"teks": "Menyendiri, ngopi tenang di alam/kamar tanpa gangguan.", "tipe": 1},
+        {"teks": "Tidur seharian demi memperbaiki tulang punggung yang hancur.", "tipe": 2},
+        {"teks": "Ngerjain side-hustle atau nyari ide bisnis biar cepat kaya.", "tipe": 3},
+        {"teks": "Nongkrong pake outfit paling skena, sekalian hunting foto IG.", "tipe": 4},
+        {"teks": "Doomscrolling TikTok 10 jam nonstop sampai otak mati rasa.", "tipe": 5}
+      ]
+    },
+    {
+      "pertanyaan": "Kalo ada drama atau gosip viral di sosmed, respon lu?",
+      "jawaban": [
+        {"teks": "Scroll lewatin aja. Gak ngaruh ke rekening gue.", "tipe": 1},
+        {"teks": "Ikut baca dramanya sambil meratapi nasib sendiri.", "tipe": 2},
+        {"teks": "Bikin thread analisis sok bijak biar dapet cuan X.", "tipe": 3},
+        {"teks": "Komen pakai kata-kata edgy biar kelihatan 'main character'.", "tipe": 4},
+        {"teks": "Reply pake meme absurd atau komen 'Skibidi'.", "tipe": 5}
+      ]
+    }
+  ]
+}
