@@ -2,7 +2,7 @@
   "versi_kuis": 1,
   "kumpulan_soal": [
     {
-      "pertanyaan": "Gimana cara lu ngabisin waktu weekend ideal?",
+      "pertanyaan": "Asu luuideal?",
       "jawaban": [
         {"teks": "Menyendiri, ngopi tenang di alam/kamar tanpa gangguan.", "tipe": 1},
         {"teks": "Tidur seharian demi memperbaiki tulang punggung yang hancur.", "tipe": 2},
