@@ -1,24 +1,1812 @@
 {
-  "versi_kuis": 1,
-  "kumpulan_soal": [
+  "kumpulan_soal_id": [
     {
-      "pertanyaan": "Asu kog ra munculluuideal?",
+      "pertanyaan": "Ada notif chat dari grup kerja/kampus jam 9 malam. Reaksimu?",
       "jawaban": [
-        {"teks": "Menyendiri, ngopi tenang di alam/kamar tanpa gangguan.", "tipe": 1},
-        {"teks": "Tidur seharian demi memperbaiki tulang punggung yang hancur.", "tipe": 2},
-        {"teks": "Ngerjain side-hustle atau nyari ide bisnis biar cepat kaya.", "tipe": 3},
-        {"teks": "Nongkrong pake outfit paling skena, sekalian hunting foto IG.", "tipe": 4},
-        {"teks": "Doomscrolling TikTok 10 jam nonstop sampai otak mati rasa.", "tipe": 5}
+        {"teks": "Langsung buka laptop dan kerjain. Cepat selesai, cepat tenang.", "tipe": 1},
+        {"teks": "Pura-pura tidur, HP di-flight mode. Masa bodoh, jam kerja udah habis!", "tipe": 7},
+        {"teks": "Buka chatnya aja nggak berani, overthinking takut ada masalah besar.", "tipe": 5},
+        {"teks": "Biarkan orang lain yang balas duluan, aku nyimak aja dari notif bar.", "tipe": 6}
       ]
     },
     {
-      "pertanyaan": "Kalo ada drama atau gosip viral di sosmed, respon lu?",
+      "pertanyaan": "Lagi asyik scroll TikTok/Reels, tiba-tiba FYP isinya orang sukses di usia 20-an...",
       "jawaban": [
-        {"teks": "Scroll lewatin aja. Gak ngaruh ke rekening gue.", "tipe": 1},
-        {"teks": "Ikut baca dramanya sambil meratapi nasib sendiri.", "tipe": 2},
-        {"teks": "Bikin thread analisis sok bijak biar dapet cuan X.", "tipe": 3},
-        {"teks": "Komen pakai kata-kata edgy biar kelihatan 'main character'.", "tipe": 4},
-        {"teks": "Reply pake meme absurd atau komen 'Skibidi'.", "tipe": 5}
+        {"teks": "Tiba-tiba merasa gagal hidup, insecure, dan galau sampai pagi.", "tipe": 5},
+        {"teks": "Langsung terinspirasi, nulis to-do list, dan dengerin podcast bisnis.", "tipe": 1},
+        {"teks": "Scroll terus ke bawah cari video kucing lucu. Males mikir berat.", "tipe": 3},
+        {"teks": "Komen 'Semoga nular rezekinya amin', terus lanjut rebahan.", "tipe": 8}
+      ]
+    },
+    {
+      "pertanyaan": "Promo diskon tanggal kembar (12.12 / Payday Sale) dimulai! Kamu...",
+      "jawaban": [
+        {"teks": "Check-out semua barang di keranjang pakai Paylater. YOLO!", "tipe": 4},
+        {"teks": "Ngecek dompet, narik nafas panjang, tutup aplikasi e-commerce.", "tipe": 7},
+        {"teks": "Beli barang-barang rumah tangga (sabun, odol) mumpung murah.", "tipe": 6},
+        {"teks": "Beli vitamin, koyo, dan bantal leher ortopedi impian.", "tipe": 2}
+      ]
+    },
+    {
+      "pertanyaan": "Kumpul keluarga, terus ditanya: 'Kapan nikah?' atau 'Kapan lulus?'",
+      "jawaban": [
+        {"teks": "Jawab diplomatis: 'Doain aja secepatnya, lagi fokus nabung/karir nih.'", "tipe": 1},
+        {"teks": "Senyum kecut sambil nahan nangis, langsung kabur ke toilet.", "tipe": 5},
+        {"teks": "Jawab ngasal: 'Nunggu hilal turun dari langit', biar pada bingung.", "tipe": 8},
+        {"teks": "Cuma senyum-senyum nyengir kayak NPC sambil ngunyah nastar.", "tipe": 6}
+      ]
+    },
+    {
+      "pertanyaan": "Ada tugas/kerjaan susah, dan sekarang ada AI (ChatGPT, dll). Kamu bakal:",
+      "jawaban": [
+        {"teks": "Pakai AI buat riset data, tapi tetap diedit rapi biar hasilnya sempurna.", "tipe": 1},
+        {"teks": "Copy-paste 100% dari ChatGPT tanpa dibaca lagi. Yang penting kelar!", "tipe": 3},
+        {"teks": "Nggak pakai AI karena gaptek, kerjain manual sambil ngeluh capek.", "tipe": 7},
+        {"teks": "Pakai AI buat bikin alasan izin sakit atau bales chat dosen/bos.", "tipe": 8}
+      ]
+    },
+    {
+      "pertanyaan": "Niatnya mulai diet hari ini, eh malam-malam ada yang bawain martabak manis...",
+      "jawaban": [
+        {"teks": "Tolak mentah-mentah! Disiplin adalah kunci tubuh bugar GigaChad.", "tipe": 1},
+        {"teks": "Makan 3 potong, terus merasa bersalah dan overthinking soal berat badan.", "tipe": 5},
+        {"teks": "Sikat aja semua! Dietnya bisa dilanjutin besok (tiap hari ngomong gini).", "tipe": 4},
+        {"teks": "Makan sepotong aja, takut gula darah naik dan besoknya lemes.", "tipe": 2}
+      ]
+    },
+    {
+      "pertanyaan": "Tanggal tua, saldo di ATM sisa 25 ribu rupiah. Gimana caramu bertahan?",
+      "jawaban": [
+        {"teks": "Pecah celengan atau pakai uang darurat yang emang udah diinvestasikan.", "tipe": 1},
+        {"teks": "Makan mie instan pakai nasi setiap hari sambil nunggu keajaiban gajian.", "tipe": 7},
+        {"teks": "Numpang makan di rumah teman/pacar tiap jam makan siang.", "tipe": 8},
+        {"teks": "Biasa aja, masih ada stok telur sama beras di dapur. Hidup terus berjalan.", "tipe": 6}
+      ]
+    },
+    {
+      "pertanyaan": "Cuaca di luar lagi hujan deras, dingin, dan asyik banget. Kamu ngapain?",
+      "jawaban": [
+        {"teks": "Tarik selimut, rebahan, tidur pules bagaikan beruang kutub.", "tipe": 3},
+        {"teks": "Bikin teh anget, balur perut pakai minyak angin biar nggak masuk angin.", "tipe": 2},
+        {"teks": "Dengerin lagu galau di Spotify sambil ngeliatin rintik hujan di jendela.", "tipe": 5},
+        {"teks": "Update story Instagram foto hujan pakai caption estetik.", "tipe": 4}
+      ]
+    },
+    {
+      "pertanyaan": "Lagi jalan di mall, dari jauh kelihatan ada teman lama yang agak nyebelin...",
+      "jawaban": [
+        {"teks": "Sengaja putar balik atau masuk ke toko baju pura-pura milih kaos.", "tipe": 8},
+        {"teks": "Tetap jalan santai, sapa secukupnya 'Eh, halo', terus langsung cabut.", "tipe": 6},
+        {"teks": "Deg-degan takut disapa dan diajak MLM/pinjem duit.", "tipe": 5},
+        {"teks": "Samperin duluan buat pamer pencapaian kerjaan/hidup sekarang.", "tipe": 1}
+      ]
+    },
+    {
+      "pertanyaan": "Temen ngajak nongkrong ke cafe hits yang harganya mahal banget.",
+      "jawaban": [
+        {"teks": "Ikut aja demi konten sosmed, walau cuma pesen air putih hangat.", "tipe": 4},
+        {"teks": "Nolak dengan tegas. 'Sorry bro, budget nongkrong bulan ini udah habis.'", "tipe": 1},
+        {"teks": "Banyak alasan: 'Aduh sori nih ketiduran', padahal lagi asyik rebahan.", "tipe": 3},
+        {"teks": "Ikut nongkrong, tapi numpang Wi-Fi buat ngerjain revisian kantor.", "tipe": 7}
+      ]
+    },
+	{
+      "pertanyaan": "Langganan streaming (Netflix, Spotify, dll) tiap bulan jalan terus tapi jarang ditonton...",
+      "jawaban": [
+        {"teks": "Putus semua langganan! Mending uangnya dialokasikan ke reksadana.", "tipe": 1},
+        {"teks": "Tetap bayar biar gak kudet kalau ada series baru yang lagi viral.", "tipe": 4},
+        {"teks": "Biarin aja auto-debit, males ribet nyari tombol unsubscribe-nya.", "tipe": 3},
+        {"teks": "Tiap liat tagihannya langsung lemes, overthinking duit abis ke mana.", "tipe": 5}
+      ]
+    },
+    {
+      "pertanyaan": "Lagi diem, tiba-tiba kerasa HP di kantong getar. Pas dicek ternyata gak ada notif apa-apa...",
+      "jawaban": [
+        {"teks": "Langsung panik, overthinking takut ada chat darurat bos yang kehapus.", "tipe": 5},
+        {"teks": "Kecewa banget, padahal udah siap-siap mau pamer screenshot chat.", "tipe": 4},
+        {"teks": "Biasa aja, emang saraf tubuh udah jompo dan sering kedutan sendiri.", "tipe": 2},
+        {"teks": "Masukin HP lagi ke kantong, lanjut merem tiduran. Gak peduli.", "tipe": 3}
+      ]
+    },
+    {
+      "pertanyaan": "Niatnya ke supermarket cuma mau beli sabun muka, pas keluar dari kasir...",
+      "jawaban": [
+        {"teks": "Bawa troli penuh isi snack viral, kopi kekinian, dan barang diskon.", "tipe": 4},
+        {"teks": "Tetap beli sabun muka doang. Disiplin finansial nomor satu!", "tipe": 1},
+        {"teks": "Malah beli minyak angin, plester hangat, ama suplemen sendi.", "tipe": 2},
+        {"teks": "Pasrah ngeliat bon belanjaan panjang yang bikin dompet menangis.", "tipe": 7}
+      ]
+    },
+    {
+      "pertanyaan": "Temen upload foto circle di IG. Muka dia estetik, tapi muka kamu ngeblur dan merem...",
+      "jawaban": [
+        {"teks": "Overthinking semalaman, mikir jangan-jangan dia sengaja dan jahat.", "tipe": 5},
+        {"teks": "Komen kocak pakai akun alter, bikin keributan kecil di lapak dia.", "tipe": 8},
+        {"teks": "Biarin aja, males mikirin hal gak penting, hidup udah terlalu capek.", "tipe": 6},
+        {"teks": "Langsung upload foto tandingan di IG story yang muka kamu paling glowing.", "tipe": 4}
+      ]
+    },
+    {
+      "pertanyaan": "Bikin resolusi bulan ini mau rajin ke gym dan hidup sehat. Eksekusinya?",
+      "jawaban": [
+        {"teks": "Bangun jam 5 pagi, pre-workout, konsisten angkat beban demi body goals.", "tipe": 1},
+        {"teks": "Datang ke gym cuma 15 menit buat foto di cermin, terus pulang.", "tipe": 4},
+        {"teks": "Baru angkat dumbbell 2 kilo, besoknya encok seminggu gak bisa bangun.", "tipe": 2},
+        {"teks": "Gak pernah datang, cuma donasi uang member tiap bulan karena mager.", "tipe": 3}
+      ]
+    },
+    {
+      "pertanyaan": "Ada thread di X (Twitter) atau TikTok kupas tuntas skandal influencer yang lagi rame...",
+      "jawaban": [
+        {"teks": "Baca dari awal sampai akhir, masuk space, ikut debat di komentar.", "tipe": 8},
+        {"teks": "Gak peduli, mending pakai waktu buat belajar skill baru di YouTube.", "tipe": 1},
+        {"teks": "Bookmark dulu biar gak kelihatan kuper, tapi gak pernah dibaca lagi.", "tipe": 3},
+        {"teks": "Ikut nge-share ke grup chat biar keliatan paling up-to-date.", "tipe": 4}
+      ]
+    },
+    {
+      "pertanyaan": "Paket belanja online yang kamu tunggu-tunggu akhirnya sampai di depan rumah!",
+      "jawaban": [
+        {"teks": "Unboxing sambil direkam buat konten 'Unboxing Aesthetic' di medsos.", "tipe": 4},
+        {"teks": "Senang sih, tapi langsung pusing mikirin cicilan Paylater bulan depan.", "tipe": 7},
+        {"teks": "Ditaruh aja dulu di lantai, males ngebukanya, ntar-ntaran aja.", "tipe": 3},
+        {"teks": "Gerak cepat robek plastiknya, rapihin barangnya sesuai tempatnya.", "tipe": 1}
+      ]
+    },
+    {
+      "pertanyaan": "Temen satu tim bikin blunder fatal yang bikin kerjaan kalian harus diulang dari awal...",
+      "jawaban": [
+        {"teks": "Marah-marah di grup WA pakai sindiran sarkas tapi gak sebut nama.", "tipe": 8},
+        {"teks": "Tarik nafas, pasrah ngerjain ulang sendirian ditemani es kopi susu.", "tipe": 7},
+        {"teks": "Jantung langsung berdebar, overthinking takut disalahin atasan.", "tipe": 5},
+        {"teks": "Ambil alih pimpinan, bagi tugas baru biar kelar lebih efektif.", "tipe": 1}
+      ]
+    },
+    {
+      "pertanyaan": "Muncul notif 'Penyimpanan HP Penuh'. Apa yang bakal kamu hapus duluan?",
+      "jawaban": [
+        {"teks": "Hapus ratusan screenshot gak penting isi bukti drama masa lalu.", "tipe": 8},
+        {"teks": "Hapus dokumen atau materi kerjaan lama yang udah gak kepakai.", "tipe": 1},
+        {"teks": "Gak dihapus, mending upgrade langganan iCloud/Google One pakai Paylater.", "tipe": 4},
+        {"teks": "Diemin aja sampai HP-nya nge-lag sendiri, males milih-milih foto.", "tipe": 3}
+      ]
+    },
+    {
+      "pertanyaan": "Datang ke acara kondangan sendirian dan gak ada satu pun orang yang kamu kenal...",
+      "jawaban": [
+        {"teks": "Pojokan terus sambil main HP, pura-pura sibuk balas chat penting.", "tipe": 6},
+        {"teks": "Langsung PDK ke orang baru, bagi-bagi kartu nama buat networking.", "tipe": 1},
+        {"teks": "Fokus keliling pondokan makanan sampai kenyang, terus langsung pulang.", "tipe": 3},
+        {"teks": "Gelisah, overthinking ngerasa semua orang lagi ngeliatin baju kamu.", "tipe": 5}
+      ]
+    },
+    {
+      "pertanyaan": "Jam 16:50 (10 menit sebelum jam pulang), tiba-tiba bos ngajak meeting dadakan...",
+      "jawaban": [
+        {"teks": "Bawa buku catatan, siap ngasih ide brilian biar kelihatan menonjol.", "tipe": 1},
+        {"teks": "Ngumpat dalam hati, pasrah ikut meeting sambil nahan air mata.", "tipe": 7},
+        {"teks": "Join meeting tapi off cam & off mic, lanjut rebahan di sofa.", "tipe": 3},
+        {"teks": "Spam stiker nangis atau meme pasrah di grup chat tongkrongan.", "tipe": 8}
+      ]
+    },
+    {
+      "pertanyaan": "Muka Facebook ingetin 'Kenangan 10 Tahun Lalu' pas jaman alay...",
+      "jawaban": [
+        {"teks": "Langsung hapus karena cringe parah, overthinking takut ada yang liat.", "tipe": 5},
+        {"teks": "Repost ke IG Story buat bahan ketawaan dan mancing engagement.", "tipe": 4},
+        {"teks": "Diemin aja, semua orang juga punya masa lalu yang memalukan.", "tipe": 6},
+        {"teks": "Disimpen buat dijadiin stiker WA nistain diri sendiri.", "tipe": 8}
+      ]
+    },
+    {
+      "pertanyaan": "Lagi ngirit duit, eh tiba-tiba artis favorit ngumumin konser di kotamu!",
+      "jawaban": [
+        {"teks": "Hajar pakai Paylater/Pinjol! Urusan makan bulan depan pikir nanti.", "tipe": 4},
+        {"teks": "Gak ikutan, mending uangnya buat nambah portofolio saham/crypto.", "tipe": 1},
+        {"teks": "Nonton fancam buram di TikTok aja dari atas kasur, gratis.", "tipe": 3},
+        {"teks": "Nangis di pojok kamar sambil dengerin lagunya karena gak punya duit.", "tipe": 5}
+      ]
+    },
+    {
+      "pertanyaan": "Lagi jalan santai, tiba-tiba kelingking kaki kepentok ujung meja...",
+      "jawaban": [
+        {"teks": "Langsung oles minyak tawon, meratapi tulang yang makin rapuh.", "tipe": 2},
+        {"teks": "Nyalahin alam semesta dan merasa hari ini sial banget tiada tara.", "tipe": 5},
+        {"teks": "Tendang balik mejanya buat menunjukkan siapa yang berkuasa.", "tipe": 8},
+        {"teks": "Cuma bilang 'Aduh', ngelus dikit, terus lanjut jalan lagi.", "tipe": 6}
+      ]
+    },
+    {
+      "pertanyaan": "Persiapan packing baju buat liburan singkat 2 hari 1 malam...",
+      "jawaban": [
+        {"teks": "Bawa tepat 2 baju, 2 celana. Sangat presisi dan efisien.", "tipe": 1},
+        {"teks": "Bawa 10 setel baju lengkap demi stok foto OOTD estetik di setiap spot.", "tipe": 4},
+        {"teks": "Asal masukin baju ke tas 10 menit sebelum berangkat.", "tipe": 3},
+        {"teks": "Setengah koper isinya obat-obatan, vitamin, koyo, dan tolak angin.", "tipe": 2}
+      ]
+    },
+    {
+      "pertanyaan": "Gak sengaja tahu kalau mantan/crush jadian sama orang yang beda jauh sama kamu...",
+      "jawaban": [
+        {"teks": "Stalking akun pacar barunya pakai akun fake sampai ke akar-akarnya.", "tipe": 8},
+        {"teks": "Baguslah, mending aku fokus upgrade diri dan karir biar dia nyesel.", "tipe": 1},
+        {"teks": "Bikin puisi galau atau dengerin lagu Nadin Amizah tengah malam.", "tipe": 5},
+        {"teks": "Langsung ngajak bestie ngopi mahal buat gibahin mereka.", "tipe": 4}
+      ]
+    },
+    {
+      "pertanyaan": "Gaya main game kamu (Mobile atau PC) itu biasanya kayak gimana?",
+      "jawaban": [
+        {"teks": "Sangat kompetitif, gila rank, marah-marah kalau timnya noob.", "tipe": 1},
+        {"teks": "Main game simulasi nanam sayur (Stardew/Harvest Moon) pelarian dari dunia kerja.", "tipe": 7},
+        {"teks": "Cuma main game yang lagi viral aja biar bisa ikutan ngobrol.", "tipe": 4},
+        {"teks": "Sengaja ngetroll, nge-feed, atau gangguin temen satu tim biar kalah.", "tipe": 8}
+      ]
+    },
+    {
+      "pertanyaan": "Lagi asyik kerja/nonton, tiba-tiba Wi-Fi rumah mati total selama sejam...",
+      "jawaban": [
+        {"teks": "Langsung nyalain personal hotspot dari HP. Waktu adalah uang!", "tipe": 1},
+        {"teks": "Bengong natap tembok, tiba-tiba mikirin krisis eksistensial hidup.", "tipe": 5},
+        {"teks": "Alasan sempurna buat berhenti ngerjain tugas dan lanjut tidur siang.", "tipe": 3},
+        {"teks": "Nelpon teknisi provider dan nerima permintaan maaf mereka dengan pasrah.", "tipe": 6}
+      ]
+    },
+    {
+      "pertanyaan": "Naik KRL / Bus Trans yang lagi penuh sesak parah pas jam pulang kerja...",
+      "jawaban": [
+        {"teks": "Berdiri tegap, sekalian melatih otot core dan postur tubuh.", "tipe": 1},
+        {"teks": "Mata liar nyari kursi kosong karena punggung dan betis udah mau copot.", "tipe": 2},
+        {"teks": "Pasang earphone, tutup mata sambil berdiri, pasrah kegencet orang.", "tipe": 7},
+        {"teks": "Kalau bisa duduk ngemper di lantai sih duduk, mager banget berdiri.", "tipe": 3}
+      ]
+    },
+    {
+      "pertanyaan": "Ada barang perabotan di rumah yang rusak (misal: keran bocor / pintu bunyi)...",
+      "jawaban": [
+        {"teks": "Buka YouTube, cari tutorial, dan perbaiki sendiri kayak tukang pro.", "tipe": 1},
+        {"teks": "Langsung panggil tukang. Gak mau ribet dan ngabisin waktu.", "tipe": 6},
+        {"teks": "Diakalin pakai lakban atau karet, berharap bertahan selamanya.", "tipe": 8},
+        {"teks": "Dibiarkan rusak sampai berbulan-bulan karena males benerinnya.", "tipe": 3}
+      ]
+    },
+    {
+      "pertanyaan": "Alarm pagi bunyi jam 06:00, padahal kamu harus bersiap-siap untuk pergi kerja atau kuliah...",
+      "jawaban": [
+        {"teks": "Snooze tiap 5 menit sampai jam 07:00, baru panik lari-lari.", "tipe": 3},
+        {"teks": "Langsung bangun tegak, push-up 20 kali, dan bikin smoothies sehat.", "tipe": 1},
+        {"teks": "Matiin alarm, pasrah kalau telat atau bolos. Tidur nomor satu!", "tipe": 7},
+        {"teks": "Bangun pelan-pelan sambil megang pinggang, encok kumat karena salah posisi tidur.", "tipe": 2}
+      ]
+    },
+    {
+      "pertanyaan": "Pas kumpul keluarga besar, tiba-tiba tante atau om nanya 'Kapan nikah?' atau 'Kerja di mana sekarang?'...",
+      "jawaban": [
+        {"teks": "Senyum kecut, overthinking sepanjang acara merasa jadi produk gagal keluarga.", "tipe": 5},
+        {"teks": "Nanya balik: 'Kapan anaknya Tante bayar utang ke mama saya?' biar sekalian ribut.", "tipe": 8},
+        {"teks": "Jawab dengan tenang dan berkelas sambil membagikan kartu nama bisnis barumu.", "tipe": 1},
+        {"teks": "Pura-pura tersedak makanan terus kabur ke kamar mandi sampai acara selesai.", "tipe": 6}
+      ]
+    },
+    {
+      "pertanyaan": "Salah kirim chat ghibah atau sindiran sarkas ke grup kerjaan yang di dalamnya ada bos dan manajer...",
+      "jawaban": [
+        {"teks": "Langsung 'delete for everyone', tapi jantung berdebar kencang dan overthinking seminggu.", "tipe": 5},
+        {"teks": "Gak usah dihapus, sekalian ketik kelanjutannya: 'Maaf pak, sekadar mengingatkan fakta.'", "tipe": 8},
+        {"teks": "Typing cepat: 'Maaf ponakan mainin HP', pasrah lahir batin kalau besok dipanggil HRD.", "tipe": 7},
+        {"teks": "Bodo amat, lanjut tidur lagi. Paling parah cuma dipecat, tinggal cari loker lain.", "tipe": 3}
+      ]
+    },
+    {
+      "pertanyaan": "Sudah antre sangat panjang di kasir supermarket, pas mau bayar baru sadar kalau dompet atau HP tertinggal...",
+      "jawaban": [
+        {"teks": "Muka merah padam, keringat dingin, overthinking takut dikira modus mau menipu.", "tipe": 5},
+        {"teks": "Pura-pura menelepon: 'Eh uangnya kurang ya?' terus pelan-pelan kabur mundur.", "tipe": 6},
+        {"teks": "Langsung negosiasi pinjam uang ke orang di belakang antrean dengan jaminan KTP.", "tipe": 1},
+        {"teks": "Pasrah meninggalkan belanjaan di meja kasir sambil minta maaf berulang kali.", "tipe": 7}
+      ]
+    },
+    {
+      "pertanyaan": "Rambutmu salah potong dan hasilnya aneh banget, pas kapsternya nanya: 'Gimana mas/mbak, suka?'",
+      "jawaban": [
+        {"teks": "Bilang 'Bagus kok, suka banget', pas keluar langsung nangis di dalam mobil/parkiran.", "tipe": 7},
+        {"teks": "Marah-marah di tempat, minta ganti rugi, atau minimal potongannya digratiskan.", "tipe": 8},
+        {"teks": "Foto rambut baru, langsung dijadikan konten TikTok 'Gagal Potong Rambut' demi views.", "tipe": 4},
+        {"teks": "Pasrah aja sambil manggut-manggut, ntar juga tumbuh lagi. Males debat.", "tipe": 6}
+      ]
+    },
+    {
+      "pertanyaan": "Niatnya cuma mau scroll TikTok atau Instagram sebentar sebelum tidur, pas kamu sadar ternyata...",
+      "jawaban": [
+        {"teks": "Udah jam 3 pagi, mata sepet, kepala pusing, padahal besok masuk kerja jam 8.", "tipe": 2},
+        {"teks": "Udah nemu 5 ide bisnis baru dan langsung dicatat rapi di aplikasi Notion.", "tipe": 1},
+        {"teks": "Malah keterusan check out barang-barang gak berguna yang ada di keranjang kuning.", "tipe": 4},
+        {"teks": "Lemes ngeliat kuota internet mendadak habis dan besok gak bisa dengerin lagu galau.", "tipe": 7}
+      ]
+    },
+    {
+      "pertanyaan": "Ada panggilan masuk dari nomor tidak dikenal (Unknown Number) sampai 3 kali berturut-turut...",
+      "jawaban": [
+        {"teks": "Jantung langsung deg-degan, panik overthinking takut ditagih pinjol atau ada musibah.", "tipe": 5},
+        {"teks": "Biarkan HP berdering sampai mati sendiri, haram hukumnya mengangkat nomor asing.", "tipe": 6},
+        {"teks": "Angkat langsung, dengerin salesnya ngomong, lalu didebat sampai salesnya kesal sendiri.", "tipe": 8},
+        {"teks": "Angkat cepat dengan nada profesional, kali aja tawaran interview dari perusahaan impian.", "tipe": 1}
+      ]
+    },
+    {
+      "pertanyaan": "Diajakin reuni sekolah atau acara buka puasa bersama yang sudah direncanakan matang dari sebulan lalu...",
+      "jawaban": [
+        {"teks": "Semangat datang pakai outfit terbaik demi menunjukkan kesuksesan karir sekarang.", "tipe": 4},
+        {"teks": "Pas hari H bikin alasan sakit atau ada urusan mendadak, padahal cuma mager keluar.", "tipe": 3},
+        {"teks": "Datang paling awal, ikut bantu koordinasi tempat dan memesan menu makanan.", "tipe": 1},
+        {"teks": "Ikut aja, tapi di sana cuma mojok meratapi nasib melihat teman-teman sudah pada sukses.", "tipe": 7}
+      ]
+    },
+    {
+      "pertanyaan": "Iseng naik ke atas timbangan berat badan di rumah, pas liat angkanya ternyata naik drastis...",
+      "jawaban": [
+        {"teks": "Seketika overthinking, langsung mencari menu diet ekstrem yang cepat di Google.", "tipe": 5},
+        {"teks": "Gak kaget, pantas saja sendi dan lutut belakangan ini sudah sering linu menahan beban.", "tipe": 2},
+        {"teks": "Bodo amat, hidup cuma sekali, mending lanjut pesan martabak manis cokelat keju.", "tipe": 3},
+        {"teks": "Langsung membuat jadwal defisit kalori dan olahraga ketat mulai jam ini juga.", "tipe": 1}
+      ]
+    },
+    {
+      "pertanyaan": "Belanja baju secara online, pas barangnya datang dan dicoba ternyata kekecilan atau kesempitan...",
+      "jawaban": [
+        {"teks": "Bikin video unboxing sambil ngamuk-ngamuk, kasih bintang 1 ke tokonya.", "tipe": 8},
+        {"teks": "Disimpan saja di lemari, dijadikan motivasi buat kurus (walau gak pernah terwujud).", "tipe": 3},
+        {"teks": "Langsung di-preloved atau dijual kembali ke teman kantor biar dapet untung dikit.", "tipe": 1},
+        {"teks": "Nangis meratapi nasib badan yang makin lebar, overthinking mikirin tumpukan lemak.", "tipe": 5}
+      ]
+    },
+    {
+      "pertanyaan": "Belanja bulanan ke supermarket, niat awal cuma mau beli sabun cuci piring satu botol...",
+      "jawaban": [
+        {"teks": "Beli pas sesuai catatan list belanjaan awal yang sudah dianggarkan.", "tipe": 1},
+        {"teks": "Keluar supermarket bawa troli penuh snack, skincare viral, dan barang diskon.", "tipe": 4},
+        {"teks": "Mager keliling rak, mending jastip atau pesan online aja dari atas kasur.", "tipe": 3},
+        {"teks": "Overthinking di depan rak selama 20 menit cuma buat bandingin harga selisih Rp500.", "tipe": 5}
+      ]
+    },
+    {
+      "pertanyaan": "Keadaan meja kerja atau kamar tidurmu saat ini kalau dilihat atau dinilai oleh orang lain...",
+      "jawaban": [
+        {"teks": "Sangat rapi, estetik, minimalis, mirip seperti ruangan contoh di Pinterest.", "tipe": 1},
+        {"teks": "Penuh tumpukan koyo, minyak angin, suplemen pelindung sendi, dan vitamin.", "tipe": 2},
+        {"teks": "Berantakan kayak kapal pecah, tapi anehnya kamu tahu persis letak tiap barang.", "tipe": 3},
+        {"teks": "Penuh tumpukan bungkus cemilan dan kopi, mirip markas hacker garis keras.", "tipe": 8}
+      ]
+    },
+    {
+      "pertanyaan": "Diajak nongkrong di kafe hits sama teman-teman, padahal keuangan akhir bulan lagi kritis...",
+      "jawaban": [
+        {"teks": "Tetap gas ikutan demi gengsi dan update IG Story, masalah boncos dipikir nanti.", "tipe": 4},
+        {"teks": "Tolak dengan jujur dan santai: 'Lagi bokek nih, mending main ke rumahku aja.'", "tipe": 6},
+        {"teks": "Ikut datang tapi cuma pesan es teh manis paling murah sambil masang muka melas.", "tipe": 7},
+        {"teks": "Datang, makan paling banyak, pas bayar pura-pura ke toilet atau lupa bawa dompet.", "tipe": 8}
+      ]
+    },
+    {
+      "pertanyaan": "Nonton film di bioskop yang udah kamu tunggu-tunggu, di tengah film tiba-tiba kebelet pipis parah...",
+      "jawaban": [
+        {"teks": "Tahan sekuat tenaga demi gak melewatkan plot penting, auto melatih fokus.", "tipe": 1},
+        {"teks": "Overthinking sepanjang sisa film, takut kandung kemih meledak atau kena penyakit.", "tipe": 5},
+        {"teks": "Langsung keluar ke toilet dengan tenang, kalau ketinggalan cerita tinggal baca sinopsis.", "tipe": 6},
+        {"teks": "Keluar toilet sambil megang pinggang, nyesel kenapa tadi sebelum masuk minum es kopi literan.", "tipe": 2}
+      ]
+    },
+    {
+      "pertanyaan": "Google Maps tiba-tiba mengarahkan jalan memotong lewat kuburan atau jalan sempit berlumpur pas malam hari...",
+      "jawaban": [
+        {"teks": "Keringat dingin, merinding, overthinking takut diculik hantu atau dihadang begal.", "tipe": 5},
+        {"teks": "Tancap gas aja sambil klakson kencang-kencang biar penunggu kuburannya ikutan kaget.", "tipe": 8},
+        {"teks": "Putar balik dengan tenang tanpa panik, cari jalan utama lain yang lebih aman.", "tipe": 6},
+        {"teks": "Pasrah ngikutin jalannya sambil berdoa biar motor atau mobilnya gak mogok di tengah.", "tipe": 7}
+      ]
+    },
+    {
+      "pertanyaan": "Beli barang elektronik atau perabotan rumah baru yang butuh dirakit sendiri secara mandiri...",
+      "jawaban": [
+        {"teks": "Baca buku panduan lembar demi lembar dengan teliti sebelum mulai merakit.", "tipe": 1},
+        {"teks": "Gak usah dirakit, biarin tergeletak di kardus sampai ada orang lain yang benerin.", "tipe": 3},
+        {"teks": "Langsung rakit pakai insting, sisa bautnya banyak tapi yang penting barangnya berdiri.", "tipe": 8},
+        {"teks": "Baru mau ngangkat kardusnya, pinggang udah bunyi 'krek' dan encok langsung kumat.", "tipe": 2}
+      ]
+    },
+    {
+      "pertanyaan": "Ketika hari Minggu malam tiba dan kamu sadar kalau besok sudah harus menghadapi hari Senin...",
+      "jawaban": [
+        {"teks": "Overthinking mikirin tumpukan kerjaan besok sampai gak bisa tidur semalaman.", "tipe": 5},
+        {"teks": "Meratapi nasib di pojokan kamar, heran kenapa akhir pekan berjalan secepat kilat.", "tipe": 7},
+        {"teks": "Bodo amat, nikmati malam ini dengan marathon film sampai subuh, senin tinggal izin sakit.", "tipe": 3},
+        {"teks": "Tidur jam 9 malam, pasang afirmasi positif buat produktivitas kerja besok pagi.", "tipe": 1}
+      ]
+    },
+    {
+      "pertanyaan": "Dapat email atau pesan berisi kritik pedas yang menyudutkan hasil karyamu atau tokomu...",
+      "jawaban": [
+        {"teks": "Analisis kritiknya secara objektif, jadikan evaluasi buat perbaikan ke depan.", "tipe": 1},
+        {"teks": "Balas dengan kalimat sarkas yang gak kalah pedas sampai yang ngritik kena mental.", "tipe": 8},
+        {"teks": "Langsung down, overthinking seharian mikir 'apakah aku seburuk itu?'.", "tipe": 5},
+        {"teks": "Baca sekilas, taruh HP, lalu lanjut makan siang. Anggap aja angin lalu.", "tipe": 6}
+      ]
+    },
+    {
+      "pertanyaan": "Pas lagi gabut total di akhir pekan dan gak ada agenda keluar rumah sama sekali...",
+      "jawaban": [
+        {"teks": "Seharian rebahan di kasur, posisi tidur gak berubah dari pagi sampai sore.", "tipe": 3},
+        {"teks": "Bersih-bersih rumah total, kelola keuangan, dan bikin to-do list untuk minggu depan.", "tipe": 1},
+        {"teks": "Iseng bikin video 'A Day in My Life' versi aesthetic padahal cuma di dalam kamar.", "tipe": 4},
+        {"teks": "Pengennya produktif, tapi baru duduk sebentar punggung udah pegal, akhirnya tidur lagi pakai koyo.", "tipe": 2}
+      ]
+    },
+    {
+      "pertanyaan": "Lagi jalan di tempat umum, tiba-tiba ada orang dadah-dadah ke arahmu dengan heboh...",
+      "jawaban": [
+        {"teks": "Balas dadah sambil senyum, pas makin dekat baru sadar dia dadahin orang di belakangmu.", "tipe": 5},
+        {"teks": "Pura-pura gak liat, lanjut main HP atau pasang muka datar biar gak salah tingkah.", "tipe": 6},
+        {"teks": "Sengaja samperin terus tos atau peluk sekalian biar dia yang bingung siapa kamu.", "tipe": 8},
+        {"teks": "Langsung nunduk, pura-pura benerin tali sepatu biar gak perlu interaksi.", "tipe": 7}
+      ]
+    }
+  ],
+
+  "kumpulan_soal_en": [
+    {
+      "pertanyaan": "Work/college group chat goes off at 9 PM. Your reaction?",
+      "jawaban": [
+        {"teks": "Open my laptop and do it immediately. Fast work, fast peace.", "tipe": 1},
+        {"teks": "Pretend to sleep, phone on airplane mode. Working hours are over!", "tipe": 7},
+        {"teks": "Too scared to even read it, overthinking a disaster happened.", "tipe": 5},
+        {"teks": "Let others reply first, I'm just reading from the notification bar.", "tipe": 6}
+      ]
+    },
+    {
+      "pertanyaan": "Scrolling TikTok and your FYP shows a successful 20-something millionaire...",
+      "jawaban": [
+        {"teks": "Suddenly feel like a failure, insecure, and sad all night.", "tipe": 5},
+        {"teks": "Get inspired, write a to-do list, and listen to a business podcast.", "tipe": 1},
+        {"teks": "Keep scrolling to find funny cat videos. Too lazy to think hard.", "tipe": 3},
+        {"teks": "Comment 'Claiming this energy', then go back to sleep.", "tipe": 8}
+      ]
+    },
+    {
+      "pertanyaan": "Massive online Payday Sale just started! You...",
+      "jawaban": [
+        {"teks": "Check out everything in the cart using Paylater. YOLO!", "tipe": 4},
+        {"teks": "Check my empty wallet, sigh deeply, and close the app.", "tipe": 7},
+        {"teks": "Buy basic household needs (soap, toothpaste) while it's cheap.", "tipe": 6},
+        {"teks": "Buy vitamins, pain relief patches, and an orthopedic neck pillow.", "tipe": 2}
+      ]
+    },
+    {
+      "pertanyaan": "Family gathering, someone asks: 'When are you getting married/graduating?'",
+      "jawaban": [
+        {"teks": "Diplomatic answer: 'Pray for me, I'm focusing on my career/savings right now.'", "tipe": 1},
+        {"teks": "Smile awkwardly while holding back tears, run to the bathroom.", "tipe": 5},
+        {"teks": "Absurd answer: 'Waiting for aliens to abduct me', just to confuse them.", "tipe": 8},
+        {"teks": "Just smile like an NPC while chewing cookies.", "tipe": 6}
+      ]
+    },
+    {
+      "pertanyaan": "You have a hard task, and now there's AI (ChatGPT, etc.). You will:",
+      "jawaban": [
+        {"teks": "Use AI for data research, but edit it perfectly for the best result.", "tipe": 1},
+        {"teks": "Copy-paste 100% from ChatGPT without reading it. As long as it's done!", "tipe": 3},
+        {"teks": "I don't use AI, I do it manually while complaining I'm tired.", "tipe": 7},
+        {"teks": "Use AI to generate sick leave excuses or reply to my boss.", "tipe": 8}
+      ]
+    },
+    {
+      "pertanyaan": "Starting a diet today, but someone brings sweet martabak at night...",
+      "jawaban": [
+        {"teks": "Reject it completely! Discipline is the key to a GigaChad body.", "tipe": 1},
+        {"teks": "Eat 3 slices, then feel super guilty and overthink my weight.", "tipe": 5},
+        {"teks": "Eat it all! The diet starts tomorrow (I say this every day).", "tipe": 4},
+        {"teks": "Eat just one slice, afraid my blood sugar will spike.", "tipe": 2}
+      ]
+    },
+    {
+      "pertanyaan": "End of the month, only $2 left in your bank account. How to survive?",
+      "jawaban": [
+        {"teks": "Break the piggy bank or use the emergency fund I safely invested.", "tipe": 1},
+        {"teks": "Eat instant noodles with rice every day waiting for the payday miracle.", "tipe": 7},
+        {"teks": "Crash at a friend's/partner's house every lunch hour.", "tipe": 8},
+        {"teks": "It's fine, I still have eggs and rice in the kitchen. Life goes on.", "tipe": 6}
+      ]
+    },
+    {
+      "pertanyaan": "It's raining heavily outside, cold and cozy. What are you doing?",
+      "jawaban": [
+        {"teks": "Pull the blanket, lay down, sleep like a hibernating bear.", "tipe": 3},
+        {"teks": "Make hot tea, rub eucalyptus oil on my stomach to avoid getting sick.", "tipe": 2},
+        {"teks": "Listen to sad songs on Spotify while staring dramatically at the window.", "tipe": 5},
+        {"teks": "Update an Instagram story of the rain with an aesthetic caption.", "tipe": 4}
+      ]
+    },
+    {
+      "pertanyaan": "Walking in a mall, you spot an annoying old friend from afar...",
+      "jawaban": [
+        {"teks": "Immediately turn around or enter a random store pretending to shop.", "tipe": 8},
+        {"teks": "Keep walking normally, say 'Oh hey', and leave quickly.", "tipe": 6},
+        {"teks": "Heart beating fast, scared they will ask for a loan or pitch an MLM.", "tipe": 5},
+        {"teks": "Approach them first to flex my current life/career achievements.", "tipe": 1}
+      ]
+    },
+    {
+      "pertanyaan": "A friend invites you to hang out at a super expensive hyped cafe.",
+      "jawaban": [
+        {"teks": "Go just for social media content, even if I only order warm water.", "tipe": 4},
+        {"teks": "Reject firmly. 'Sorry bro, my hangout budget is exhausted this month.'", "tipe": 1},
+        {"teks": "Make excuses: 'Oops I fell asleep', when I'm actually just lazy in bed.", "tipe": 3},
+        {"teks": "Go, but use their free Wi-Fi to finish office revisions.", "tipe": 7}
+      ]
+    },
+	{
+      "pertanyaan": "Monthly streaming subscriptions (Netflix, Spotify, etc.) keep running but you barely watch them...",
+      "jawaban": [
+        {"teks": "Cancel all of them! Better to invest the money into mutual funds.", "tipe": 1},
+        {"teks": "Keep paying so I won't feel left out when a new series goes viral.", "tipe": 4},
+        {"teks": "Just let the auto-debit run, too lazy to find the unsubscribe button.", "tipe": 3},
+        {"teks": "Sigh every time I see the bill, overthinking where all my money went.", "tipe": 5}
+      ]
+    },
+    {
+      "pertanyaan": "You're sitting quietly and suddenly feel your phone vibrate. But there's no notification...",
+      "jawaban": [
+        {"teks": "Panic immediately, overthinking that I missed an urgent text from my boss.", "tipe": 5},
+        {"teks": "Super disappointed, I was already prepared to flex a screenshot.", "tipe": 4},
+        {"teks": "It's fine, my body is just old and my nerves are twitching on their own.", "tipe": 2},
+        {"teks": "Put it back in my pocket, close my eyes and take a nap. Don't care.", "tipe": 3}
+      ]
+    },
+    {
+      "pertanyaan": "You go to the supermarket just to buy face wash, but when checking out...",
+      "jawaban": [
+        {"teks": "My cart is full of viral snacks, hyped coffee, and discounted items.", "tipe": 4},
+        {"teks": "Still buy just the face wash. Financial discipline is number one!", "tipe": 1},
+        {"teks": "Ended up buying medicated oil, pain patches, and joint supplements.", "tipe": 2},
+        {"teks": "Accept my fate while staring at a long receipt that makes my wallet cry.", "tipe": 7}
+      ]
+    },
+    {
+      "pertanyaan": "A friend uploads a circle photo on IG. They look aesthetic, but your face is blurry...",
+      "jawaban": [
+        {"teks": "Overthink all night, wondering if they did it on purpose because they hate me.", "tipe": 5},
+        {"teks": "Leave a chaotic comment using an alter account to stir minor drama.", "tipe": 8},
+        {"teks": "Let it be, too tired to care about trivial things, life is hard enough.", "tipe": 6},
+        {"teks": "Immediately upload a counter-photo on my IG story where I look glowing.", "tipe": 4}
+      ]
+    },
+    {
+      "pertanyaan": "Making a resolution to hit the gym and live healthy this month. The execution?",
+      "jawaban": [
+        {"teks": "Wake up at 5 AM, take pre-workout, consistently lift for my body goals.", "tipe": 1},
+        {"teks": "Go to the gym for just 15 minutes to take a mirror selfie, then go home.", "tipe": 4},
+        {"teks": "Lifted a 2kg dumbbell and now my back hurts so bad I can't get up for a week.", "tipe": 2},
+        {"teks": "Never actually went, just donating membership money monthly because I'm lazy.", "tipe": 3}
+      ]
+    },
+    {
+      "pertanyaan": "There is a massive thread on X (Twitter) or TikTok exposing an influencer's scandal...",
+      "jawaban": [
+        {"teks": "Read from start to finish, join the audio space, debate in the comments.", "tipe": 8},
+        {"teks": "Don't care, better to spend time learning new skills on YouTube.", "tipe": 1},
+        {"teks": "Bookmark it so I don't look clueless, but never actually read it.", "tipe": 3},
+        {"teks": "Share it immediately to my group chat to seem like the most updated person.", "tipe": 4}
+      ]
+    },
+    {
+      "pertanyaan": "The online shopping package you've been waiting for finally arrives!",
+      "jawaban": [
+        {"teks": "Record the unboxing for an 'Aesthetic Unboxing' content on social media.", "tipe": 4},
+        {"teks": "Happy, but instantly stressed thinking about next month's Paylater bill.", "tipe": 7},
+        {"teks": "Just leave it on the floor, too lazy to open it right now, maybe later.", "tipe": 3},
+        {"teks": "Rip the plastic open immediately, neatly organize the items where they belong.", "tipe": 1}
+      ]
+    },
+    {
+      "pertanyaan": "A teammate makes a fatal blunder that forces everyone to redo the work from scratch...",
+      "jawaban": [
+        {"teks": "Rant in the group chat using passive-aggressive roasts without naming them.", "tipe": 8},
+        {"teks": "Take a deep breath, accept my fate, and redo it alone with iced coffee.", "tipe": 7},
+        {"teks": "Heart racing immediately, overthinking that the boss will blame me.", "tipe": 5},
+        {"teks": "Take over the leadership, reassign tasks to finish it faster and effectively.", "tipe": 1}
+      ]
+    },
+    {
+      "pertanyaan": "A 'Storage Full' notification pops up. What are you deleting first?",
+      "jawaban": [
+        {"teks": "Delete hundreds of useless screenshots saved as past drama evidence.", "tipe": 8},
+        {"teks": "Delete old documents or old work materials that are no longer used.", "tipe": 1},
+        {"teks": "Won't delete, rather upgrade my iCloud/Google One using Paylater.", "tipe": 4},
+        {"teks": "Ignore it until my phone lags out, too lazy to sort through photos.", "tipe": 3}
+      ]
+    },
+    {
+      "pertanyaan": "Attending a wedding party alone and you don't know a single soul there...",
+      "jawaban": [
+        {"teks": "Stay in the corner staring at my phone, pretending to reply to urgent texts.", "tipe": 6},
+        {"teks": "Approach new people immediately, passing out business cards for networking.", "tipe": 1},
+        {"teks": "Focus on hitting all the food stalls until full, then leave immediately.", "tipe": 3},
+        {"teks": "Anxious, overthinking that everyone is judging my outfit.", "tipe": 5}
+      ]
+    },
+    {
+      "pertanyaan": "At 4:50 PM (10 mins before clocking out), boss calls for a sudden meeting...",
+      "jawaban": [
+        {"teks": "Bring a notebook, ready to pitch ideas and stand out.", "tipe": 1},
+        {"teks": "Curse internally, join the meeting while holding back tears.", "tipe": 7},
+        {"teks": "Join but turn off cam & mic, continue laying on the couch.", "tipe": 3},
+        {"teks": "Spam crying stickers and memes in the besties' group chat.", "tipe": 8}
+      ]
+    },
+    {
+      "pertanyaan": "Facebook 'Memories' reminds you of your cringe edgy phase from 10 years ago...",
+      "jawaban": [
+        {"teks": "Delete it instantly out of cringe, overthink if anyone saw it.", "tipe": 5},
+        {"teks": "Repost it to IG Story ironically to farm likes and engagement.", "tipe": 4},
+        {"teks": "Ignore it, everyone has an embarrassing past.", "tipe": 6},
+        {"teks": "Save it to be used as a reaction meme against myself.", "tipe": 8}
+      ]
+    },
+    {
+      "pertanyaan": "You're trying to save money, but your favorite artist announces a concert!",
+      "jawaban": [
+        {"teks": "Max out Paylater/Credit Card! I'll figure out how to eat next month.", "tipe": 4},
+        {"teks": "Skip it, better to put that money into my stock/crypto portfolio.", "tipe": 1},
+        {"teks": "Just watch the blurry TikTok fancams from my bed, for free.", "tipe": 3},
+        {"teks": "Cry in the corner of my room listening to their songs because I'm broke.", "tipe": 5}
+      ]
+    },
+    {
+      "pertanyaan": "Walking casually and you accidentally stub your pinky toe on a table...",
+      "jawaban": [
+        {"teks": "Apply medicinal oil immediately, mourning my fragile bones.", "tipe": 2},
+        {"teks": "Blame the universe and feel like today is the worst day ever.", "tipe": 5},
+        {"teks": "Kick the table back to establish dominance.", "tipe": 8},
+        {"teks": "Just say 'Ouch', rub it a bit, and keep walking.", "tipe": 6}
+      ]
+    },
+    {
+      "pertanyaan": "Packing clothes for a short 2-day, 1-night trip...",
+      "jawaban": [
+        {"teks": "Pack exactly 2 shirts and 2 pants. Peak precision and efficiency.", "tipe": 1},
+        {"teks": "Pack 10 full outfits just in case for aesthetic OOTD photos.", "tipe": 4},
+        {"teks": "Randomly throw clothes into a bag 10 minutes before leaving.", "tipe": 3},
+        {"teks": "Half the suitcase is filled with meds, vitamins, and pain patches.", "tipe": 2}
+      ]
+    },
+    {
+      "pertanyaan": "You find out your ex/crush is dating someone completely opposite of you...",
+      "jawaban": [
+        {"teks": "Stalk the new partner using a fake account down to their roots.", "tipe": 8},
+        {"teks": "Good for them, I'll focus on upgrading myself so they'll regret it.", "tipe": 1},
+        {"teks": "Write a sad poem or listen to sad indie songs at midnight.", "tipe": 5},
+        {"teks": "Immediately invite besties for expensive coffee to gossip about it.", "tipe": 4}
+      ]
+    },
+    {
+      "pertanyaan": "What is your gaming style (Mobile or PC) usually like?",
+      "jawaban": [
+        {"teks": "Super competitive, rank-obsessed, angry if the team is noob.", "tipe": 1},
+        {"teks": "Play farming simulators (Stardew/Harvest Moon) to escape work life.", "tipe": 7},
+        {"teks": "Only play viral games so I can join the conversation.", "tipe": 4},
+        {"teks": "Troll, feed intentionally, or annoy teammates just for fun.", "tipe": 8}
+      ]
+    },
+    {
+      "pertanyaan": "While working/watching, the home Wi-Fi suddenly goes down for an hour...",
+      "jawaban": [
+        {"teks": "Turn on mobile hotspot immediately. Time is money!", "tipe": 1},
+        {"teks": "Stare at the wall, suddenly experiencing an existential crisis.", "tipe": 5},
+        {"teks": "Perfect excuse to stop working and take a long nap.", "tipe": 3},
+        {"teks": "Call the ISP and accept their automated apology peacefully.", "tipe": 6}
+      ]
+    },
+    {
+      "pertanyaan": "Riding a super crowded train/bus during rush hour...",
+      "jawaban": [
+        {"teks": "Stand up straight, it's a good workout for my core and posture.", "tipe": 1},
+        {"teks": "Frantically look for a seat because my back and calves are screaming.", "tipe": 2},
+        {"teks": "Put on earphones, close my eyes, accept getting squished by people.", "tipe": 7},
+        {"teks": "If I could sit on the floor, I would. Too lazy to stand.", "tipe": 3}
+      ]
+    },
+    {
+      "pertanyaan": "A household item is broken (e.g., leaky faucet, squeaky door)...",
+      "jawaban": [
+        {"teks": "Open YouTube, find a tutorial, and fix it myself like a pro.", "tipe": 1},
+        {"teks": "Call a handyman. I don't want the hassle and waste of time.", "tipe": 6},
+        {"teks": "Fix it with duct tape and hope it holds together forever.", "tipe": 8},
+        {"teks": "Leave it broken for months because I'm too lazy to fix it.", "tipe": 3}
+      ]
+    },
+    {
+      "pertanyaan": "The morning alarm rings at 6:00 AM, but you have to get ready for work or college...",
+      "jawaban": [
+        {"teks": "Snooze every 5 minutes until 7:00 AM, then panic and run around.", "tipe": 3},
+        {"teks": "Wake up instantly, do 20 push-ups, and make a healthy smoothie.", "tipe": 1},
+        {"teks": "Turn off the alarm, accept getting late or skipping. Sleep is number one!", "tipe": 7},
+        {"teks": "Wake up clutching my lower back, back pain flares up due to wrong sleeping position.", "tipe": 2}
+      ]
+    },
+    {
+      "pertanyaan": "During a big family gathering, an aunt or uncle suddenly asks 'When are you getting married?' or 'Where do you work now?'...",
+      "jawaban": [
+        {"teks": "Smile bitterly, overthinking the whole event feeling like a family failure.", "tipe": 5},
+        {"teks": "Ask back: 'When is your kid going to pay back their debt to my mom?' to stir drama.", "tipe": 8},
+        {"teks": "Answer calmly and elegantly while handing out your new business cards.", "tipe": 1},
+        {"teks": "Pretend to choke on food and escape to the bathroom until the event ends.", "tipe": 6}
+      ]
+    },
+    {
+      "pertanyaan": "Accidentally sent a gossipy or sarcastic text to the office group chat which includes your boss and manager...",
+      "jawaban": [
+        {"teks": "Delete for everyone immediately, but heart racing, overthinking for a week.", "tipe": 5},
+        {"teks": "Leave it, type the continuation: 'Sorry sir, just a gentle reminder of the facts.'", "tipe": 8},
+        {"teks": "Type quickly: 'Sorry my nephew was playing with my phone,' prepared if HR calls tomorrow.", "tipe": 7},
+        {"teks": "Don't care, go back to sleep. Worst case scenario I get fired, can find another job.", "tipe": 3}
+      ]
+    },
+    {
+      "pertanyaan": "After waiting in a very long supermarket queue, you realize you left your wallet or phone at home when paying...",
+      "jawaban": [
+        {"teks": "Face turns completely red, cold sweat, overthinking that people think I'm a scammer.", "tipe": 5},
+        {"teks": "Pretend to call someone: 'Oh, not enough cash?' then slowly slip away backward.", "tipe": 6},
+        {"teks": "Negotiate immediately to borrow money from the person behind using my ID card as collateral.", "tipe": 1},
+        {"teks": "Give up, leave the groceries at the counter while apologizing repeatedly.", "tipe": 7}
+      ]
+    },
+    {
+      "pertanyaan": "Your hair gets completely ruined by a bad haircut, then the barber asks: 'How is it, do you like it?'...",
+      "jawaban": [
+        {"teks": "Say 'It's great, love it!', then cry in the car or parking lot right after leaving.", "tipe": 7},
+        {"teks": "Get angry on the spot, demand a refund, or at least a free cut.", "tipe": 8},
+        {"teks": "Take a photo of the new hair, make a 'Bad Haircut' TikTok for views.", "tipe": 4},
+        {"teks": "Accept my fate while nodding along, it will grow back anyway. Too lazy to argue.", "tipe": 6}
+      ]
+    },
+    {
+      "pertanyaan": "You intend to just scroll TikTok or Instagram for a bit before sleeping, but when you realize...",
+      "jawaban": [
+        {"teks": "It's already 3 AM, eyes dry, head spinning, have work at 8 AM tomorrow.", "tipe": 2},
+        {"teks": "Already found 5 new business ideas and noted them down neatly in Notion.", "tipe": 1},
+        {"teks": "Ended up checking out useless items from the shopping cart.", "tipe": 4},
+        {"teks": "Sad to see data quota depleted and won't be able to listen to sad songs tomorrow.", "tipe": 7}
+      ]
+    },
+    {
+      "pertanyaan": "An unknown number calls you 3 times in a row...",
+      "jawaban": [
+        {"teks": "Heart starts racing, panicking and overthinking about loan sharks or disasters.", "tipe": 5},
+        {"teks": "Let the phone ring until it stops, never answer unknown numbers.", "tipe": 6},
+        {"teks": "Answer immediately, listen to the telemarketer, and argue until they get annoyed.", "tipe": 8},
+        {"teks": "Answer quickly with a professional tone, hoping it's a job interview offer.", "tipe": 1}
+      ]
+    },
+    {
+      "pertanyaan": "Invited to a school reunion or dinner gathering that was planned a month ago...",
+      "jawaban": [
+        {"teks": "Excited to attend wearing my best outfit to show off my career success.", "tipe": 4},
+        {"teks": "Make an excuse of being sick on the D-day, even though I'm just too lazy to go out.", "tipe": 3},
+        {"teks": "Arrive the earliest, help coordinate the venue and food menu.", "tipe": 1},
+        {"teks": "Go anyway, but spend time in the corner lamenting how successful my friends are.", "tipe": 7}
+      ]
+    },
+    {
+      "pertanyaan": "Stepping on the weighing scale at home out of curiosity, and seeing your weight spiked drastically...",
+      "jawaban": [
+        {"teks": "Instantly overthink, immediately search for extreme rapid diet plans on Google.", "tipe": 5},
+        {"teks": "Not surprised, my joints and knees have been aching lately from carrying the weight.", "tipe": 2},
+        {"teks": "Don't care, you only live once, might as well order chocolate cheese sweet martabak.", "tipe": 3},
+        {"teks": "Set up a strict calorie deficit schedule and workout routine starting this hour.", "tipe": 1}
+      ]
+    },
+    {
+      "pertanyaan": "When you buy clothes online, and they arrive but turn out to be way too tight or small...",
+      "jawaban": [
+        {"teks": "Record an angry unboxing video, leave a furious 1-star review for the shop.", "tipe": 8},
+        {"teks": "Keep it in the closet as 'weight loss motivation' (which never happens).", "tipe": 3},
+        {"teks": "Resell or pre-loved it to a colleague immediately to make a quick buck.", "tipe": 1},
+        {"teks": "Cry over my expanding body, overthinking about the piles of fat.", "tipe": 5}
+      ]
+    },
+    {
+      "pertanyaan": "Going grocery shopping, intending to buy just one bottle of dish soap...",
+      "jawaban": [
+        {"teks": "Stick strictly to the pre-budgeted shopping list.", "tipe": 1},
+        {"teks": "Leave the supermarket with a cart full of snacks, viral skincare, and discounted items.", "tipe": 4},
+        {"teks": "Too lazy to walk the aisles, better order online from my bed.", "tipe": 3},
+        {"teks": "Overthinking in front of the shelf for 20 minutes just to compare a $0.10 price difference.", "tipe": 5}
+      ]
+    },
+    {
+      "pertanyaan": "The current state of your desk or bedroom if someone else were to see or judge it...",
+      "jawaban": [
+        {"teks": "Extremely neat, aesthetic, minimalist, looks like a Pinterest showroom.", "tipe": 1},
+        {"teks": "Full of pain relief patches, herbal oils, joint supplements, and vitamins.", "tipe": 2},
+        {"teks": "A complete mess, but somehow you know exactly where everything is located.", "tipe": 3},
+        {"teks": "Filled with empty snack bags and coffee cups, looking like a hardcore hacker's den.", "tipe": 8}
+      ]
+    },
+    {
+      "pertanyaan": "Invited to hang out at a trendy cafe with friends, but your finances are critical at the end of the month...",
+      "jawaban": [
+        {"teks": "Go anyway for the clout and IG Stories, figure out the financial damage later.", "tipe": 4},
+        {"teks": "Decline honestly and casually: 'I'm broke right now, let's just chill at my place.'", "tipe": 6},
+        {"teks": "Go along but only order the cheapest iced tea while wearing a miserable face.", "tipe": 7},
+        {"teks": "Go, eat the most, and pretend to go to the toilet or say you forgot your wallet when the bill arrives.", "tipe": 8}
+      ]
+    },
+    {
+      "pertanyaan": "Watching a highly anticipated movie in the theater, and midway through you badly need to pee...",
+      "jawaban": [
+        {"teks": "Hold it with all your might to not miss any key plot points, peak focus training.", "tipe": 1},
+        {"teks": "Overthinking for the rest of the movie, terrified your bladder will burst.", "tipe": 5},
+        {"teks": "Go to the restroom calmly, if I miss anything I can just read the synopsis later.", "tipe": 6},
+        {"teks": "Exit holding your lower back, deeply regretting that giant iced coffee you drank before.", "tipe": 2}
+      ]
+    },
+    {
+      "pertanyaan": "Google Maps suddenly directs you through a shortcut via a cemetery or a muddy narrow alley at night...",
+      "jawaban": [
+        {"teks": "Cold sweat, goosebumps, overthinking about ghosts or getting ambushed.", "tipe": 5},
+        {"teks": "Speed up while honking aggressively so the ghosts get startled too.", "tipe": 8},
+        {"teks": "Turn back calmly without panicking, look for a safer main road.", "tipe": 6},
+        {"teks": "Accept your fate and drive through, praying the vehicle doesn't break down.", "tipe": 7}
+      ]
+    },
+    {
+      "pertanyaan": "Buying a new electronic item or home furniture that requires DIY assembly...",
+      "jawaban": [
+        {"teks": "Read the instruction manual page by page thoroughly before assembling.", "tipe": 1},
+        {"teks": "Don't assemble it, leave it in the box until someone else kindly offers to fix it.", "tipe": 3},
+        {"teks": "Assemble it using pure instinct, lots of leftover screws but as long as it stands up.", "tipe": 8},
+        {"teks": "Just as I'm about to lift the box, my back cracks and instant back pain flares up.", "tipe": 2}
+      ]
+    },
+    {
+      "pertanyaan": "When Sunday night arrives and you realize you have to face Monday tomorrow...",
+      "jawaban": [
+        {"teks": "Overthinking the mountain of work tomorrow, leading to a sleepless night.", "tipe": 5},
+        {"teks": "Lamenting your fate in the corner, wondering why the weekend flew by so fast.", "tipe": 7},
+        {"teks": "Who cares, enjoy tonight by binge-watching movies till dawn, call in sick on Monday.", "tipe": 3},
+        {"teks": "Go to bed by 9 PM, setting positive affirmations for tomorrow's work productivity.", "tipe": 1}
+      ]
+    },
+    {
+      "pertanyaan": "Receiving an email or message with harsh criticism attacking your work or shop...",
+      "jawaban": [
+        {"teks": "Analyze the criticism objectively, use it as an evaluation for future improvement.", "tipe": 1},
+        {"teks": "Reply with equally spicy sarcasm until the critic undergoes a mental breakdown.", "tipe": 8},
+        {"teks": "Instantly get depressed, overthinking all day 'am I really that bad?'.", "tipe": 5},
+        {"teks": "Glance at it briefly, put down the phone, and continue lunch. Treat it like a breeze.", "tipe": 6}
+      ]
+    },
+    {
+      "pertanyaan": "Completely bored on a weekend with zero plans to go out at all...",
+      "jawaban": [
+        {"teks": "Lounge in bed all day, sleeping position unchanged from morning till evening.", "tipe": 3},
+        {"teks": "Deep clean the house, manage finances, and create a to-do list for next week.", "tipe": 1},
+        {"teks": "Make an aesthetic 'A Day in My Life' vlog even though I'm just inside my room.", "tipe": 4},
+        {"teks": "Want to be productive, but after sitting for a bit my back aches, so back to sleep with pain patches.", "tipe": 2}
+      ]
+    },
+    {
+      "pertanyaan": "Walking in a public space and someone suddenly waves excitedly in your direction...",
+      "jawaban": [
+        {"teks": "Wave back with a smile, only to realize up close they were waving to the person behind you.", "tipe": 5},
+        {"teks": "Pretend not to see, look at your phone or keep a blank face to avoid awkwardness.", "tipe": 6},
+        {"teks": "Sengaja walk up and high-five or hug them anyway just to confuse them.", "tipe": 8},
+        {"teks": "Look down immediately, pretend to tie your shoelaces to avoid interaction.", "tipe": 7}
+      ]
+    }
+  ],
+
+  "kumpulan_soal_jv": [
+    {
+      "pertanyaan": "Ono notif chat grup kerjo/kampus jam 9 wengi. Reaksimu?",
+      "jawaban": [
+        {"teks": "Langsung mbukak laptop digarap. Ndang bar, ndang ayem.", "tipe": 1},
+        {"teks": "Ethok-ethok turu, HP di-flight mode. Bodo amat, wayah kerjo wis entek!", "tipe": 7},
+        {"teks": "Mbukak chat wae ra wani, overthinking wedi ono masalah gede.", "tipe": 5},
+        {"teks": "Ben wong liyo sing mbales dhisik, aku nyimak seko notif wae.", "tipe": 6}
+      ]
+    },
+    {
+      "pertanyaan": "Lagi asyik scroll TikTok, moro-moro FYP isine wong sukses umur 20-an...",
+      "jawaban": [
+        {"teks": "Moro-moro rumangsa gagal urip, insecure, lan galau tekan esuk.", "tipe": 5},
+        {"teks": "Langsung terinspirasi, nulis to-do list, ngrungokno podcast bisnis.", "tipe": 1},
+        {"teks": "Scroll terus golek video kucing lucu. Males mikir abot.", "tipe": 3},
+        {"teks": "Komen 'Semoga nular rejekine amin', bar kui lanjut rebahan.", "tipe": 8}
+      ]
+    },
+    {
+      "pertanyaan": "Promo diskon tanggal kembar (12.12) diwiwiti! Kowe...",
+      "jawaban": [
+        {"teks": "Check-out kabeh barang ning keranjang gawe Paylater. YOLO!", "tipe": 4},
+        {"teks": "Ngecek dompet tipis, narik nafas dawa, nutup aplikasi e-commerce.", "tipe": 7},
+        {"teks": "Tuku barang kebutuhan omah (sabun, odol) mumpung murah.", "tipe": 6},
+        {"teks": "Tuku vitamin, koyo, lan bantal gulu empuk idaman.", "tipe": 2}
+      ]
+    },
+    {
+      "pertanyaan": "Kumpul keluarga, terus ditakoni: 'Kapan rabi?' utawa 'Kapan lulus?'",
+      "jawaban": [
+        {"teks": "Jawab sopan: 'Donga'ne wae secepate, lagi fokus nabung/karir ki.'", "tipe": 1},
+        {"teks": "Mesem kecut karo ngempet nangis, langsung mlayu menyang WC.", "tipe": 5},
+        {"teks": "Jawab ngawur: 'Ngenteni wahyu seko langit', ben do bingung kabeh.", "tipe": 8},
+        {"teks": "Mung mesam-mesem koyo NPC karo ngunyah nastar.", "tipe": 6}
+      ]
+    },
+    {
+      "pertanyaan": "Ono tugas/gawean angel, saiki ono AI (ChatGPT, dll). Kowe bakal:",
+      "jawaban": [
+        {"teks": "Nganggo AI nggo riset data, tapi tetep diedit rapi ben hasile jos.", "tipe": 1},
+        {"teks": "Copy-paste 100% seko ChatGPT ra diwoco meneh. Sing penting bar!", "tipe": 3},
+        {"teks": "Ora nganggo AI mergo gaptek, garap manual karo ngeluh kesel.", "tipe": 7},
+        {"teks": "Nganggo AI gawe alesan ijin loro utawa mbales chat dosen/bos.", "tipe": 8}
+      ]
+    },
+    {
+      "pertanyaan": "Niate mulai diet dino iki, lha kok bengi-bengi ono sing nggawakke terang bulan...",
+      "jawaban": [
+        {"teks": "Tolak mentah-mentah! Disiplin iku kunci awak sehat GigaChad.", "tipe": 1},
+        {"teks": "Mangan 3 potong, terus nyesel lan overthinking babagan bobot awak.", "tipe": 5},
+        {"teks": "Sikat wae kabeh! Diet-e iso dilanjut sesuk (saben dino ngomong ngene).", "tipe": 4},
+        {"teks": "Mangan sak potong wae, wedi gulo getih mundhak lan sesuk lemes.", "tipe": 2}
+      ]
+    },
+    {
+      "pertanyaan": "Tanggal tuwa, saldo ning ATM gari 25 ewu. Piye caramu bertahan?",
+      "jawaban": [
+        {"teks": "Mecah celengan utawa nganggo duit darurat sing wis disiapke.", "tipe": 1},
+        {"teks": "Mangan mie instan karo sego saben dino ngenteni keajaiban bayaran.", "tipe": 7},
+        {"teks": "Nunak-nunuk melu mangan ning omahe konco/pacar pas jam awan.", "tipe": 8},
+        {"teks": "Biasa wae, isih ono stok endog karo beras ning pawon. Urip mlaku terus.", "tipe": 6}
+      ]
+    },
+    {
+      "pertanyaan": "Cuaca njobo udan deres, adem, lan penak banget. Kowe ngopo?",
+      "jawaban": [
+        {"teks": "Tarik selimut, mlungker, turu angler koyo beruang kutub.", "tipe": 3},
+        {"teks": "Nggawe teh anget, baluran lengo telon ben ra mlebu angin.", "tipe": 2},
+        {"teks": "Ngrungokno lagu ambyar ning Spotify karo nyawang udan ning jendela.", "tipe": 5},
+        {"teks": "Update story Instagram foto udan gawe caption estetik.", "tipe": 4}
+      ]
+    },
+    {
+      "pertanyaan": "Lagi mlaku ning mall, seko kadohan ketok konco lawas sing rodo nyebahi...",
+      "jawaban": [
+        {"teks": "Sengojo puter balik utawa mlebu toko klambi ethok-ethok milih kaos.", "tipe": 8},
+        {"teks": "Tetep mlaku santai, nyopo sithik 'Eh, halo', terus langsung bablas.", "tipe": 6},
+        {"teks": "Deg-degan wedi disopo terus dijak melu MLM/utang duit.", "tipe": 5},
+        {"teks": "Marani dhisik nggo pamer kesuksesan kerjo/urip saiki.", "tipe": 1}
+      ]
+    },
+    {
+      "pertanyaan": "Konco ngajak nongkrong menyang cafe hits sing regane larang banget.",
+      "jawaban": [
+        {"teks": "Melu wae demi konten sosmed, sanajan mung pesen banyu putih anget.", "tipe": 4},
+        {"teks": "Nolak karo teges. 'Sepurane bro, budget nongkrong sasi iki wis entek.'", "tipe": 1},
+        {"teks": "Akeh alesan: 'Aduh sori ki keturon', padahal asline lagi asyik rebahan.", "tipe": 3},
+        {"teks": "Melu nongkrong, tapi numpang Wi-Fi nggo garap revisian kantor.", "tipe": 7}
+      ]
+    },
+	{
+      "pertanyaan": "Saben sasi mbayar langganan streaming (Netflix, Spotify) tapi jarang ditonton...",
+      "jawaban": [
+        {"teks": "Pateni kabeh langganan! Mending duite nggo investasi reksadana.", "tipe": 1},
+        {"teks": "Tetep mbayar ben ra ketok ndeso yen ono film anyar sing viral.", "tipe": 4},
+        {"teks": "Biarin wae auto-debit, males ribet nggoleki tombol unsubscribe.", "tipe": 3},
+        {"teks": "Saben weruh tagihane langsung lemes, mikir duite entek nggo opo.", "tipe": 5}
+      ]
+    },
+    {
+      "pertanyaan": "Lagi meneng, moro-moro kroso HP ning kantong getar. Pas dicek jebul ra ono notif...",
+      "jawaban": [
+        {"teks": "Langsung panik, overthinking wedi ono chat darurat seko bos sing ilang.", "tipe": 5},
+        {"teks": "Gelo banget, padahal wis siap-siap arep pamer screenshot chat.", "tipe": 4},
+        {"teks": "Biasa wae, emang saraf awak wis jompo lan kerep keduten dewe.", "tipe": 2},
+        {"teks": "Lebokke HP meneh, lanjut merem mapan turu. Ora urus.", "tipe": 3}
+      ]
+    },
+    {
+      "pertanyaan": "Niate ning supermarket mung arep tuku sabun rai, pas metu seko kasir...",
+      "jawaban": [
+        {"teks": "Gowo troli kebak isi jajanan viral, kopi kekinian, lan barang diskon.", "tipe": 4},
+        {"teks": "Tetep tuku sabun rai tok. Disiplin duit iku nomor siji!", "tipe": 1},
+        {"teks": "Malah tuku lengo kayu putih, koyo cabe, karo suplemen balung.", "tipe": 2},
+        {"teks": "Pasrah ndelok bon blanjan dowo sing nggawe dompet nangis kejer.", "tipe": 7}
+      ]
+    },
+    {
+      "pertanyaan": "Konco upload foto circle ning IG. Muka dheweke estetik, tapi mukamu ngeblur lan merem...",
+      "jawaban": [
+        {"teks": "Overthinking sewengi, mikir ojo-ojo dheweke sengojo lan sengit karo aku.", "tipe": 5},
+        {"teks": "Komen pinter ning lapake nggo akun alter, nggawe geger sithik.", "tipe": 8},
+        {"teks": "Biarin wae, males mikir hal ra penting, urip wis kesel banget.", "tipe": 6},
+        {"teks": "Langsung upload foto tandingan ning IG story sing mukamu paling glowing.", "tipe": 4}
+      ]
+    },
+    {
+      "pertanyaan": "Nggawe resolusi sasi iki arep sregep ning gym lan urip sehat. Prakteke?",
+      "jawaban": [
+        {"teks": "Tangi jam 5 esuk, pre-workout, konsisten angkat beban demi body goals.", "tipe": 1},
+        {"teks": "Neng gym mung 15 menit nggo foto ning koco, terus langsung bali.", "tipe": 4},
+        {"teks": "Baru angkat dumbbell 2 kilo, sesuke encok seminggu ra iso tangi.", "tipe": 2},
+        {"teks": "Ra tau teko, mung donasi duit member saben sasi mergo mager.", "tipe": 3}
+      ]
+    },
+    {
+      "pertanyaan": "Ono thread ning X (Twitter) utawa TikTok ngupas tuntas skandal influencer sing lagi rame...",
+      "jawaban": [
+        {"teks": "Woco seko awal nganti rampung, melu space, melu debat ning komen.", "tipe": 8},
+        {"teks": "Ora peduli, mending wektune nggo sinau skill anyar ning YouTube.", "tipe": 1},
+        {"teks": "Bookmark dhisik ben ra ketok kuper, tapi ra tau diwoco meneh.", "tipe": 3},
+        {"teks": "Melu nge-share ning grup chat ben ketok paling ngerti info anyar.", "tipe": 4}
+      ]
+    },
+    {
+      "pertanyaan": "Paket blanjan online sing mbok enteni akhire teko ning ngarep omah!",
+      "jawaban": [
+        {"teks": "Unboxing karo direkam nggo konten 'Unboxing Aesthetic' ning sosmed.", "tipe": 4},
+        {"teks": "Seneng sih, tapi langsung ngelu mikir cicilan Paylater sasi ngarep.", "tipe": 7},
+        {"teks": "Delehke jupuk ning jubin dhisik, males mbukak, mengko-mengko wae.", "tipe": 3},
+        {"teks": "Gerak cepet suwek plastike, rasakke barange ditata ning nggone.", "tipe": 1}
+      ]
+    },
+    {
+      "pertanyaan": "Konco sak tim nggawe blunder fatal sing nggawe gaweanmu kudu dibaleni seko awal...",
+      "jawaban": [
+        {"teks": "Nesoni ning grup WA nggo sindiran sarkas tapi ra nyebut jeneng.", "tipe": 8},
+        {"teks": "Tarik nafas, pasrah nggarap ulang dewe kancani es kopi susu.", "tipe": 7},
+        {"teks": "Jantung langsung dhag-dhigan, overthinking wedi diseneni bos.", "tipe": 5},
+        {"teks": "Njupuk alih pimpinan, bagi tugas anyar ben ndang rampung efektif.", "tipe": 1}
+      ]
+    },
+    {
+      "pertanyaan": "Meweh notif 'Memori HP Kebak'. Opo sing arep mbok hapus dhisik?",
+      "jawaban": [
+        {"teks": "Hapus Atusan screenshot ra penting isi bukti drama masa lalu.", "tipe": 8},
+        {"teks": "Hapus dokumen utawa materi gawean lawas sing wis ra dinggoni.", "tipe": 1},
+        {"teks": "Ra dibusak, mending upgrade langganan iCloud nganggo Paylater.", "tipe": 4},
+        {"teks": "Menengke wae nganti HP-ne nge-lag dewe, males milih foto.", "tipe": 3}
+      ]
+    },
+    {
+      "pertanyaan": "Teko ning acara kondangan dewean lan ra ono siji-sijia wong sing mbok kenal...",
+      "jawaban": [
+        {"teks": "Ning pojokan terus karo dolanan HP, ethok-ethok sibuk bales chat.", "tipe": 6},
+        {"teks": "Langsung kenalan karo wong anyar, bagi-bagi kartu nama nggo networking.", "tipe": 1},
+        {"teks": "Fokus mubeng ning nggon panganan nganti wareg, terus langsung bali.", "tipe": 3},
+        {"teks": "Bingung, overthinking ngerasa kabeh wong lagi nyawang klambimu.", "tipe": 5}
+      ]
+    },
+    {
+      "pertanyaan": "Jam 16:50 (10 menit sakdurunge jam bali), moro-moro bos ngajak meeting dadakan...",
+      "jawaban": [
+        {"teks": "Gowo buku catetan, siap ngekeki ide brilian ben ketok pinter.", "tipe": 1},
+        {"teks": "Misuh ning njero ati, pasrah melu meeting karo ngempet nangis.", "tipe": 7},
+        {"teks": "Join meeting tapi off cam & off mic, lanjut rebahan ning kursi.", "tipe": 3},
+        {"teks": "Spam stiker nangis utawa meme pasrah ning grup WhatsApp konco.", "tipe": 8}
+      ]
+    },
+    {
+      "pertanyaan": "Facebook ngelingke 'Kenangan 10 Tahun Kepungkur' pas jaman alay...",
+      "jawaban": [
+        {"teks": "Langsung dibusak mergo cringe parah, overthinking wedi ono sing weruh.", "tipe": 5},
+        {"teks": "Repost ning IG Story nggo bahan guyonan lan golek engagement.", "tipe": 4},
+        {"teks": "Menengke wae, kabeh wong yo duwe masa lalu sing ngisin-isini.", "tipe": 6},
+        {"teks": "Disimpen nggo didadekake stiker WA ngenyek awake dewe.", "tipe": 8}
+      ]
+    },
+    {
+      "pertanyaan": "Lagi ngirit duit, eh moro-moro artis favorit ngumumno konser ning kutamu!",
+      "jawaban": [
+        {"teks": "Hajar nganggo Paylater/Pinjol! Urusan mangan sasi ngarep pikir keri.", "tipe": 4},
+        {"teks": "Ora melu, mending duite nggo nambah portofolio saham/crypto.", "tipe": 1},
+        {"teks": "Ndelok fancam burem ning TikTok wae seko dhuwur kasur, gratis.", "tipe": 3},
+        {"teks": "Nangis ning pojok kamar karo ngrungokno lagune mergo ra duwe duit.", "tipe": 5}
+      ]
+    },
+    {
+      "pertanyaan": "Lagi mlaku santai, moro-moro jenthik sikil kepentok pojokan mejo...",
+      "jawaban": [
+        {"teks": "Langsung diolesi lengo tawon, ngeratapi balung sing soyo keropos.", "tipe": 2},
+        {"teks": "Nyalahke alam semesta lan rumangsa dino iki sial banget ra karuan.", "tipe": 5},
+        {"teks": "Tendang balik mejone nggo nuduhake sopo sing luwih kuoso.", "tipe": 8},
+        {"teks": "Mung muni 'Aduh', diusap sithik, terus lanjut mlaku meneh.", "tipe": 6}
+      ]
+    },
+    {
+      "pertanyaan": "Persiapan packing klambi nggo liburan sediluk 2 dino 1 wengi...",
+      "jawaban": [
+        {"teks": "Gowo pas 2 klambi, 2 clono. Presisi lan efisien banget.", "tipe": 1},
+        {"teks": "Gowo 10 setel klambi lengkap demi stok foto OOTD estetik.", "tipe": 4},
+        {"teks": "Asal nglebokke klambi ning tas 10 menit sakdurunge budhal.", "tipe": 3},
+        {"teks": "Separuh koper isine obat, vitamin, koyo cabe, lan tolak angin.", "tipe": 2}
+      ]
+    },
+    {
+      "pertanyaan": "Ra sengojo ngerti yen mantan/crush jadian karo wong sing bedo adoh karo kowe...",
+      "jawaban": [
+        {"teks": "Stalking akun pacar anyare nganggo akun fake tekan oyote.", "tipe": 8},
+        {"teks": "Apiklah, mending aku fokus upgrade diri lan karir ben wonge nyesel.", "tipe": 1},
+        {"teks": "Nggawe geguritan galau utawa ngrungokno lagu sedih tengah wengi.", "tipe": 5},
+        {"teks": "Langsung ngajak bestie ngopi larang nggo nggibahke wong iku.", "tipe": 4}
+      ]
+    },
+    {
+      "pertanyaan": "Gaya main game-mu (Mobile utawa PC) iku biasane piye?",
+      "jawaban": [
+        {"teks": "Kompetitif banget, gila rank, muring-muring yen time noob.", "tipe": 1},
+        {"teks": "Main game nandur pari (Harvest Moon) nggo pelarian seko kesel kerjo.", "tipe": 7},
+        {"teks": "Mung main game sing lagi viral wae ben iso melu ngobrol.", "tipe": 4},
+        {"teks": "Sengojo ngetroll, nge-feed, utawa ngganggu konco sak tim ben kalah.", "tipe": 8}
+      ]
+    },
+    {
+      "pertanyaan": "Lagi asyik kerjo/nonton, moro-moro Wi-Fi omah mati total sak jam...",
+      "jawaban": [
+        {"teks": "Langsung nguripke hotspot seko HP. Wektu iku duit!", "tipe": 1},
+        {"teks": "Mlongo nyawang tembok, moro-moro mikirke krisis urip.", "tipe": 5},
+        {"teks": "Alesan pas banget nggo mandeg nggarap tugas lan lanjut turu awan.", "tipe": 3},
+        {"teks": "Nelpon teknisi provider lan nrimo njaluk ngapurane kanthi pasrah.", "tipe": 6}
+      ]
+    },
+    {
+      "pertanyaan": "Numpak KRL / Bus sing lagi kebek jejel riyel pas jam bali kerjo...",
+      "jawaban": [
+        {"teks": "Ngadeg jejeg, sisan nglatih otot core lan postur awak.", "tipe": 1},
+        {"teks": "Mripat liar nggolek kursi kosong mergo geger lan kempol wis kemeng.", "tipe": 2},
+        {"teks": "Nganggo earphone, merem karo ngadeg, pasrah kegencet wong akeh.", "tipe": 7},
+        {"teks": "Yen iso lungguh ngemper ning jubin yo lungguh, mager tenan ngadeg.", "tipe": 3}
+      ]
+    },
+    {
+      "pertanyaan": "Ono barang perabotan ning omah sing rusak (misal: kran bocor / lawang muni)...",
+      "jawaban": [
+        {"teks": "Buka YouTube, golek tutorial, lan didandani dewe koyo tukang pro.", "tipe": 1},
+        {"teks": "Langsung nyeluk tukang. Wegah ribet lan mbuang wektu.", "tipe": 6},
+        {"teks": "Diakali nganggo lakban utawa karet, ngarep-arep awet selawase.", "tipe": 8},
+        {"teks": "Dimenengke rusak nganti pirang-pirang sasi mergo males ndandani.", "tipe": 3}
+      ]
+    },
+    {
+      "pertanyaan": "Weker esuk muni jam 06:00, padahal kowe kudu siap-siap budhal kerjo utawa kuliah...",
+      "jawaban": [
+        {"teks": "Snooze saben 5 menit nganti jam 07:00, nembe panik mlayu-mlayu.", "tipe": 3},
+        {"teks": "Langsung tangi jejeg, push-up kaping 20, lan nggawe smoothies sehat.", "tipe": 1},
+        {"teks": "Pateni weker, pasrah yen telat utawa bolos. Turu iku nomor siji!", "tipe": 7},
+        {"teks": "Tangi alon-alon karo nyekel boyok, encok kumat mergo salah posisi turu.", "tipe": 2}
+      ]
+    },
+    {
+      "pertanyaan": "Pas kumpul kluwarga gedhe, moro-moro tante utawa om takon 'Kapan rabi?' utawa 'Kerjo ning ngendi saiki?'...",
+      "jawaban": [
+        {"teks": "Mesem kecut, overthinking sak nggon acara ngerasa dadi produk gagal kluwarga.", "tipe": 5},
+        {"teks": "Takon balik: 'Kapan anakke Tante nyaur utang ning mamaku?' ben sisan geger.", "tipe": 8},
+        {"teks": "Jawab kanthi tenang lan berkelas karo mbagi kartu jeneng bisnis anyarmu.", "tipe": 1},
+        {"teks": "Ethok-ethok kesedakan panganan terus kabur ning jedhing nganti rampung.", "tipe": 6}
+      ]
+    },
+    {
+      "pertanyaan": "Ora sengojo kirim chat ghibah utawa sindiran sarkas ning grup kerjoan sing ono bose...",
+      "jawaban": [
+        {"teks": "Langsung 'delete for everyone', tapi jantung dhag-dhigan, overthinking seminggu.", "tipe": 5},
+        {"teks": "Ra sah dibusak, sekalian ngetik teruse: 'Sepuntene pak, mung ngelingke fakta.'", "tipe": 8},
+        {"teks": "Ngetik cepet: 'Sepuntene ponakan dolanan HP', pasrah lair batin yen sesuk diceluk HRD.", "tipe": 7},
+        {"teks": "Ra urus, lanjut turu meneh. Paling parah dipecat, golek lowongan liyane.", "tipe": 3}
+      ]
+    },
+    {
+      "pertanyaan": "Wis antre dowo banget ning kasir supermarket, pas arep mbayar nembe sadar dompet utawa HP kari ning omah...",
+      "jawaban": [
+        {"teks": "Rai abang branang, kringet adem, overthinking wedi diarani modus ngapusi.", "tipe": 5},
+        {"teks": "Ethok-ethok nelpon wong: 'Eh duite kurang yo?' terus alon-alon mundur kabur.", "tipe": 6},
+        {"teks": "Langsung negosiasi utang duit karo wong mburine nganggo jaminan KTP.", "tipe": 1},
+        {"teks": "Pasrah ninggalke blanjan ning meja kasir karo njaluk ngapura makaping-kaping.", "tipe": 7}
+      ]
+    },
+    {
+      "pertanyaan": "Rambut salah potong dadi elek banget, pas kapstere takon: 'Piye mas/mbak, seneng?'",
+      "jawaban": [
+        {"teks": "Ngomong 'Apik kok, seneng banget', pas metu langsung nangis ning parkiran.", "tipe": 7},
+        {"teks": "Muring-muring ning nggon, njaluk ganti rugi, utawa minimal potongane gratis.", "tipe": 8},
+        {"teks": "Foto rambut anyar, dadekno konten TikTok 'Gagal Potong' ben oleh views.", "tipe": 4},
+        {"teks": "Pasrah wae karo mantuk-mantuk, mengko yo thukul meneh. Males debat.", "tipe": 6}
+      ]
+    },
+    {
+      "pertanyaan": "Niate mung arep scroll TikTok utawa Instagram sediluk sakdurunge turu, pas sadar jebule...",
+      "jawaban": [
+        {"teks": "Wis jam 3 esuk, mripat perih, sirah ngelu, padahal sesuk kerjo jam 8.", "tipe": 2},
+        {"teks": "Wis nemu 5 ide bisnis anyar lan langsung dicatet rapi ning Notion.", "tipe": 1},
+        {"teks": "Malah keterusan check out barang ra guno ning kranjang kuning.", "tipe": 4},
+        {"teks": "Lemes ndelok kuota internet entek lan sesuk ra iso ngrungokno lagu galau.", "tipe": 7}
+      ]
+    },
+    {
+      "pertanyaan": "Ono telpon mlebu seko nomer ra dikenal nganti ping 3 matumpuk-tumpuk...",
+      "jawaban": [
+        {"teks": "Jantung langsung dhag-dhigan, panik overthinking wedi ditagih pinjol.", "tipe": 5},
+        {"teks": "Menengke wae nganti mati dewe, haram hukumipun ngangkat nomer asing.", "tipe": 6},
+        {"teks": "Angkat langsung, rungokno sales-e ngomong, terus didebat nganti sales-e kesel.", "tipe": 8},
+        {"teks": "Angkat cepet nganggo nada profesional, sopo ngerti tawaran interview kerjo.", "tipe": 1}
+      ]
+    },
+    {
+      "pertanyaan": "Diajakin reuni sekolah utawa acara bukber sing wis direncanake mateng seko sasi kepungkur...",
+      "jawaban": [
+        {"teks": "Semangat teko nganggo klambi paling apik demi pamer kesuksesan karir saiki.", "tipe": 4},
+        {"teks": "Pas dino H nggawe alesan loro utawa ono urusan dadakan, padahal mung mager.", "tipe": 3},
+        {"teks": "Teko paling awal, melu koordinasi nggon lan pesen menu panganan.", "tipe": 1},
+        {"teks": "Melu wae, tapi ning kono mung pojokan meratapi nasib konco-konco wis sukses.", "tipe": 7}
+      ]
+    },
+    {
+      "pertanyaan": "Iseng munggah ning timbangan berat badan ning omah, pas ndelok angkane munggah drastis...",
+      "jawaban": [
+        {"teks": "Seketika overthinking, langsung nggoleki menu diet ekstrem ning Google.", "tipe": 5},
+        {"teks": "Ra kaget, pancen sendi karo dhengkul saiki wis kerep linu nahan beban.", "tipe": 2},
+        {"teks": "Bodo amat, urip mung sepisan, mending lanjut pesen martabak manis.", "tipe": 3},
+        {"teks": "Langsung nggawe jadwal olahraga ketat wiwit jam iki ugo.", "tipe": 1}
+      ]
+    },
+    {
+      "pertanyaan": "Tuku klambi online, pas barange teko lan dicipi jebule kekecilan utawa kesempiten...",
+      "jawaban": [
+        {"teks": "Nggawe video unboxing muring-muring, ngekek-i bintang 1 ning tokone.", "tipe": 8},
+        {"teks": "Disimpen wae ning lemari, nggo motivasi ben kuru (walau ra tau kelakon).", "tipe": 3},
+        {"teks": "Langsung di-preloved utowo didol meneh ning konco kantor ben bathi sithik.", "tipe": 1},
+        {"teks": "Nangis meratapi awak sing soyo amba, overthinking mikirke lemak.", "tipe": 5}
+      ]
+    },
+    {
+      "pertanyaan": "Blonjo bulanan ning supermarket, niate mung arep tuku sabun umbah piring sak botol...",
+      "jawaban": [
+        {"teks": "Tuku pas karo catetan blonjoan awal sing wis dianggarke.", "tipe": 1},
+        {"teks": "Metu supermarket nggowo troli kebek jajan, skincare viral, lan barang diskon.", "tipe": 4},
+        {"teks": "Mager mubeng rak, mending jastip utawa pesen online wae seko kasur.", "tipe": 3},
+        {"teks": "Overthinking ning ngarep rak nganti 20 menit mung nggo mbandingke rego selisih Rp500.", "tipe": 5}
+      ]
+    },
+    {
+      "pertanyaan": "Kahanan mejo kerjo utawa kamar turumu saiki yen didelok utawa dibiji wong liya...",
+      "jawaban": [
+        {"teks": "Rapi banget, estetik, minimalis, koyo kamar conto ning Pinterest.", "tipe": 1},
+        {"teks": "Kebek tumpukan koyo, lengo angin, suplemen dhengkul, lan vitamin.", "tipe": 2},
+        {"teks": "Berantakan koyo kapal pecah, tapi anehne kowe ngerti pas nggone saben barang.", "tipe": 3},
+        {"teks": "Kebek tumpukan bungkus jajan karo kopi, mirip markas hacker garis keras.", "tipe": 8}
+      ]
+    },
+    {
+      "pertanyaan": "Diajak nongkrong ning kafe hits karo konco-konco, padahal duit akhir sasi lagi kritis...",
+      "jawaban": [
+        {"teks": "Tetep gas mangkat demi gengsi lan update IG Story, perkoro boncos pikir keri.", "tipe": 4},
+        {"teks": "Nolak jujur lan santai: 'Lagi bokek iki, mending dolan omahku wae.'", "tipe": 6},
+        {"teks": "Melu teko tapi mung pesen es teh paling murah karo masang rai melas.", "tipe": 7},
+        {"teks": "Teko, mangan paling akeh, pas bayar ethok-ethok ning jedhing utawa lali nggowo dompet.", "tipe": 8}
+      ]
+    },
+    {
+      "pertanyaan": "Ndelok film bioskop sing wis dienteni, ning tengah film moro-moro kebelet nguyuh parah...",
+      "jawaban": [
+        {"teks": "Ngempet sekuat tenaga ben ra kelangan plot penting, sisan nglatih fokus.", "tipe": 1},
+        {"teks": "Overthinking sak nggon film, wedi kandung kemih njebled utawa dadi lara.", "tipe": 5},
+        {"teks": "Langsung metu ning jedhing kanthi tenang, yen ketinggalan kari moco sinopsis.", "tipe": 6},
+        {"teks": "Metu jedhing nyekel boyok, nyesel mau sakdurunge mlebu ngombe es kopi literan.", "tipe": 2}
+      ]
+    },
+    {
+      "pertanyaan": "Google Maps moro-moro ngarahke dalan motong lewat kuburan utawa dalan cilik jeblok pas bengi...",
+      "jawaban": [
+        {"teks": "Kringet adem, merinding, overthinking wedi diculik hantu utawa dihadang begal.", "tipe": 5},
+        {"teks": "Gas pol wae karo nglakson seru ben sing nunggu kuburan melu kaget.", "tipe": 8},
+        {"teks": "Puter balik tenang tanpo panik, nggolek dalan gede sing luwih aman.", "tipe": 6},
+        {"teks": "Pasrah manut dalane karo donga ben motor utawa mobile ra mogok ning tengah.", "tipe": 7}
+      ]
+    },
+    {
+      "pertanyaan": "Tuku barang elektronik utawa perabotan omah anyar sing kudu dirakit dewe...",
+      "jawaban": [
+        {"teks": "Moco buku panduan saben lembar kanthi teliti sakdurunge mulai ngerakit.", "tipe": 1},
+        {"teks": "Ra usah dirakit, jarno ning njero kardus nganti ono wong sing benerke.", "tipe": 3},
+        {"teks": "Langsung rakit nganggo insting, baut turah akeh sing penting barange ngadeg.", "tipe": 8},
+        {"teks": "Nembe arep ngangkat karduse, boyok wis muni 'krek' lan encok langsung kumat.", "tipe": 2}
+      ]
+    },
+    {
+      "pertanyaan": "Nalika dino Minggu bengi teko lan kowe sadar yen sesuk wis kudu ngadhepi dino Senin...",
+      "jawaban": [
+        {"teks": "Overthinking mikir gawean sesuk nganti ra iso turu sewengi muput.", "tipe": 5},
+        {"teks": "Meratapi nasib ning pojokan kamar, heran kok preian rasane cepet banget.", "tipe": 7},
+        {"teks": "Bodo amat, nikmati bengi iki nonton film nganti subuh, senin kari izin loro.", "tipe": 3},
+        {"teks": "Turu jam 9 bengi, pasang afirmasi positif nggo produktivitas kerjo sesuk isuk.", "tipe": 1}
+      ]
+    },
+    {
+      "pertanyaan": "Oleh email utawa pesen isi kritik pedes sing nyudutke hasil karyamu utawa tokomu...",
+      "jawaban": [
+        {"teks": "Dianalisis kanthi objektif, dadekno evaluasi nggo dandani mburi dino.", "tipe": 1},
+        {"teks": "Wales nganggo ukara sarkas sing padha pedese ben sing ngritik jengkel.", "tipe": 8},
+        {"teks": "Langsung down, overthinking sedino muput mikir 'opo aku pancen welek?'.", "tipe": 5},
+        {"teks": "Moco sekilas, deleh HP, terus lanjut mangan awan. Anggep wae angin liwat.", "tipe": 6}
+      ]
+    },
+    {
+      "pertanyaan": "Pas lagi gabut total ning akhir pekan lan ra ono acara metu omah babar pisan...",
+      "jawaban": [
+        {"teks": "Sedino muput rebahan ning kasur, posisi turu ra obah seko isuk tekan sore.", "tipe": 3},
+        {"teks": "Resik-resik omah total, noto keuangan, lan nggawe to-do list nggo minggu ngarep.", "tipe": 1},
+        {"teks": "Iseng nggawe video 'A Day in My Life' versi estetik padahal mung ning njero kamar.", "tipe": 4},
+        {"teks": "Pengen produktif, tapi nembe lungguh sediluk geger wis pegel, pungkasane turu maneh nganggo koyo.", "tipe": 2}
+      ]
+    },
+    {
+      "pertanyaan": "Lagi mlaku ning nggon umum, moro-moro ono wong dadah-dadah ning arahmu kanthi heboh...",
+      "jawaban": [
+        {"teks": "Wales dadah-dadah karo mesem, pas dicedaki nembe sadar wonge dadahi wong mburimu.", "tipe": 5},
+        {"teks": "Ethok-ethok ra weruh, lanjut dolanan HP utawa pasang rai datar ben ra isin.", "tipe": 6},
+        {"teks": "Sengaja dicedaki terus diajak tos utawa dirangkul sisan ben wonge bingung kowe sopo.", "tipe": 8},
+        {"teks": "Langsung ndungkluk, ethok-ethok mbenakake tali sepatu ben ra perlu sapa-sapaan.", "tipe": 7}
+      ]
+    }
+  ],
+
+  "kumpulan_soal_ms": [
+    {
+      "pertanyaan": "Ada notifikasi group chat kerja/kampus masuk pukul 9 malam. Reaksi anda?",
+      "jawaban": [
+        {"teks": "Terus buka laptop dan siapkan. Siap cepat, tenang cepat.", "tipe": 1},
+        {"teks": "Pura-pura tidur, letak phone flight mode. Masa kerja dah habis!", "tipe": 7},
+        {"teks": "Nak buka chat pun tak berani, overthinking takut ada masalah besar.", "tipe": 5},
+        {"teks": "Biar orang lain yang reply dulu, aku jadi silent reader dari notifikasi.", "tipe": 6}
+      ]
+    },
+    {
+      "pertanyaan": "Tengah syok scroll TikTok, tiba-tiba FYP tunjuk orang berjaya umur 20-an...",
+      "jawaban": [
+        {"teks": "Tiba-tiba rasa gagal dalam hidup, insecure, dan sedih sampai pagi.", "tipe": 5},
+        {"teks": "Terus rasa terinspirasi, tulis to-do list, dan dengar podcast bisnes.", "tipe": 1},
+        {"teks": "Scroll laju-laju cari video kucing kelakar. Malas fikir berat-berat.", "tipe": 3},
+        {"teks": "Komen 'Semoga berjangkit rezekinya amin', lepas tu sambung baring.", "tipe": 8}
+      ]
+    },
+    {
+      "pertanyaan": "Jualan murah tarikh kembar (12.12 / Payday Sale) bermula! Anda...",
+      "jawaban": [
+        {"teks": "Check-out semua barang dalam troli guna Paylater. YOLO!", "tipe": 4},
+        {"teks": "Check baki dompet, tarik nafas panjang, tutup apps Shopee.", "tipe": 7},
+        {"teks": "Beli barang keperluan rumah (sabun, ubat gigi) masa tengah murah.", "tipe": 6},
+        {"teks": "Beli vitamin, koyok, dan bantal leher ortopedik impian.", "tipe": 2}
+      ]
+    },
+    {
+      "pertanyaan": "Kenduri keluarga, ada yang tanya: 'Bila nak kahwin?' atau 'Bila nak grad?'",
+      "jawaban": [
+        {"teks": "Jawab diplomatik: 'Doakan jelah secepatnya, tengah fokus simpanan/kerjaya ni.'", "tipe": 1},
+        {"teks": "Senyum kelat sambil tahan nangis, terus lari masuk tandas.", "tipe": 5},
+        {"teks": "Jawab mengarut: 'Tunggu alien turun dari langit', bagi dorang blur.", "tipe": 8},
+        {"teks": "Hanya senyum sengih macam NPC sambil kunyah biskut raya.", "tipe": 6}
+      ]
+    },
+    {
+      "pertanyaan": "Ada task susah, dan sekarang ada AI (ChatGPT, dll). Anda akan:",
+      "jawaban": [
+        {"teks": "Guna AI untuk cari data, tapi edit semula supaya hasilnya perfect.", "tipe": 1},
+        {"teks": "Copy-paste 100% dari ChatGPT tanpa baca. Yang penting siap!", "tipe": 3},
+        {"teks": "Tak pandai guna AI, buat manual sambil merungut penat.", "tipe": 7},
+        {"teks": "Guna AI untuk buat alasan MC atau reply chat lecturer/bos.", "tipe": 8}
+      ]
+    },
+    {
+      "pertanyaan": "Niat mula diet hari ni, tapi malam-malam ada orang belanja murtabak...",
+      "jawaban": [
+        {"teks": "Tolak mentah-mentah! Disiplin adalah kunci badan fit GigaChad.", "tipe": 1},
+        {"teks": "Makan 3 potong, lepas tu rasa bersalah dan overthinking pasal berat badan.", "tipe": 5},
+        {"teks": "Bantai je semua! Diet boleh sambung esok (tiap hari cakap macam ni).", "tipe": 4},
+        {"teks": "Makan sikit je, takut gula dalam darah naik dan esok jadi lesu.", "tipe": 2}
+      ]
+    },
+    {
+      "pertanyaan": "Hujung bulan, baki bank tinggal RM10. Macam mana nak survive?",
+      "jawaban": [
+        {"teks": "Pecahkan tabung atau guna duit kecemasan yang memang dah diasingkan.", "tipe": 1},
+        {"teks": "Makan maggi campur nasi setiap hari tunggu keajaiban gaji masuk.", "tipe": 7},
+        {"teks": "Menempel makan kat rumah kawan/pakwe setiap kali waktu lunch.", "tipe": 8},
+        {"teks": "Biasa je, masih ada stok telur dan beras kat dapur. Hidup diteruskan.", "tipe": 6}
+      ]
+    },
+    {
+      "pertanyaan": "Cuaca kat luar hujan lebat, sejuk, dan syok habis. Anda buat apa?",
+      "jawaban": [
+        {"teks": "Tarik selimut, baring, tidur lena ibarat beruang kutub.", "tipe": 3},
+        {"teks": "Bancuh teh panas, sapu minyak angin kat perut takut masuk angin.", "tipe": 2},
+        {"teks": "Dengar lagu sedih kat Spotify sambil tenung hujan kat tingkap.", "tipe": 5},
+        {"teks": "Update story Instagram gambar hujan letak caption estetik.", "tipe": 4}
+      ]
+    },
+    {
+      "pertanyaan": "Tengah jalan kat mall, dari jauh nampak kawan lama yang agak annoying...",
+      "jawaban": [
+        {"teks": "Sengaja pusing balik atau masuk kedai baju pura-pura pilih saiz.", "tipe": 8},
+        {"teks": "Teruskan jalan macam biasa, tegur 'Eh, hi', lepas tu terus blah.", "tipe": 6},
+        {"teks": "Berdebar takut dia tegur dan ajak join MLM/pinjam duit.", "tipe": 5},
+        {"teks": "Pergi tegur dia dulu untuk show-off pencapaian kerja sekarang.", "tipe": 1}
+      ]
+    },
+    {
+      "pertanyaan": "Kawan ajak lepak kat cafe hipster yang harga dia yahudi sikit.",
+      "jawaban": [
+        {"teks": "Join je demi content socmed, walaupun sekadar order air suam.", "tipe": 4},
+        {"teks": "Tolak dengan tegas. 'Sorry bro, bajet lepak bulan ni dah out.'", "tipe": 1},
+        {"teks": "Bagi banyak alasan: 'Alamak tertidur la', padahal tengah layan phone kat katil.", "tipe": 3},
+        {"teks": "Join lepak, tapi tumpang Wi-Fi untuk siapkan kerja ofis yang tertangguh.", "tipe": 7}
+      ]
+    },
+	{
+      "pertanyaan": "Langganan streaming (Netflix, Spotify, dll) tiap bulan jalan terus tapi jarang ditonton...",
+      "jawaban": [
+        {"teks": "Cancel semua langganan! Mending duit tu letak kat reksadana.", "tipe": 1},
+        {"teks": "Tetap bayar supaya tak kudet kalau ada series baru tengah viral.", "tipe": 4},
+        {"teks": "Biar je auto-debit, malas remeh nak cari butang unsubscribe.", "tipe": 3},
+        {"teks": "Tiap kali tengok bil terus lemas, overthinking duit habis ke mana.", "tipe": 5}
+      ]
+    },
+    {
+      "pertanyaan": "Tengah lepak, tiba-tiba rasa phone kat poket bergetar. Bila check tak ada notif pun...",
+      "jawaban": [
+        {"teks": "Terus panik, overthinking takut terlepas chat urgent dari bos.", "tipe": 5},
+        {"teks": "Kecewa teruk, padahal dah ready nak screenshot chat buat flex.", "tipe": 4},
+        {"teks": "Biasa je, urat badan dah jompo lama and selalu berdenyut sendiri.", "tipe": 2},
+        {"teks": "Letak balik phone dalam poket, sambung tidur balik. Kisah pulak aku.", "tipe": 3}
+      ]
+    },
+    {
+      "pertanyaan": "Niat pergi pasar raya cuma nak beli sabun muka, sekali masa kat kaunter...",
+      "jawaban": [
+        {"teks": "Troli penuh dengan snek viral, kopi hipster, and barang diskaun.", "tipe": 4},
+        {"teks": "Tetap beli sabun muka je. Disiplin kewangan nomor satu!", "tipe": 1},
+        {"teks": "Terbeli minyak angin, plaster herba, dengan suplemen sendi.", "tipe": 2},
+        {"teks": "Pasrah tengok resit panjang gila yang buat dompet menangis.", "tipe": 7}
+      ]
+    },
+    {
+      "pertanyaan": "Kawan upload gambar circle kat IG. Muka dia aesthetic, tapi muka kau blur and merem...",
+      "jawaban": [
+        {"teks": "Overthink sepanjang malam, fikir dia sengaja sebab benci aku.", "tipe": 5},
+        {"teks": "Komen kelakar guna akaun alter, buat drama sikit kat post dia.", "tipe": 8},
+        {"teks": "Biar jelah, malas nak fikir benda remeh, hidup dah cukup penat.", "tipe": 6},
+        {"teks": "Terus upload gambar tandingan kat IG story yang muka kau paling glowing.", "tipe": 4}
+      ]
+    },
+    {
+      "pertanyaan": "Buat resolusi bulan ni nak rajin pergi gym dan hidup sihat. Eksperimen dia?",
+      "jawaban": [
+        {"teks": "Bangun jam 5 pagi, ambil pre-workout, konsisten angkat berat demi body goals.", "tipe": 1},
+        {"teks": "Pergi gym 15 minit je semata-mata nak mirror selfie, lepas tu balik.", "tipe": 4},
+        {"teks": "Baru angkat dumbbell 2 kilo, esoknya sakit pinggang seminggu tak boleh bangun.", "tipe": 2},
+        {"teks": "Tak pernah sampai pun, cuma derma duit member tiap bulan sbb mager.", "tipe": 3}
+      ]
+    },
+    {
+      "pertanyaan": "Ada thread kat X (Twitter) atau TikTok kupas habis skandal influencer tengah viral...",
+      "jawaban": [
+        {"teks": "Baca dari mula sampai habis, join space, sekali sekala gaduh kat komen.", "tipe": 8},
+        {"teks": "Tak kisah, mending guna masa tu untuk belajar skill baru kat YouTube.", "tipe": 1},
+        {"teks": "Bookmark dulu acah-acah tak nak ketinggalan info, tapi tak pernah baca balik.", "tipe": 3},
+        {"teks": "Ikut share kat group chat kawan-kawan supaya nampak paling up-to-date.", "tipe": 4}
+      ]
+    },
+    {
+      "pertanyaan": "Parcel shopping online yang kau tunggu-tunggu akhirnya sampai depan rumah!",
+      "jawaban": [
+        {"teks": "Unboxing sambil rekod buat content 'Unboxing Aesthetic' kat socmed.", "tipe": 4},
+        {"teks": "Seronok tu memang seronok, tapi terus pening fikir hutang Paylater bulan depan.", "tipe": 7},
+        {"teks": "Letak je dulu atas lantai, malas nak buka sekarang, nanti-nanti jelah.", "tipe": 3},
+        {"teks": "Gerak pantas koyak plastik, kemas barang letak kat tempat sepatutnya.", "tipe": 1}
+      ]
+    },
+    {
+      "pertanyaan": "Kawan satu team buat blunder fatal yang buat kerja korang kena re-do dari awal...",
+      "jawaban": [
+        {"teks": "Marah-marah kat group WA guna ayat sarkas tapi tak sebut nama.", "tipe": 8},
+        {"teks": "Tarik nafas, pasrah siapkan balik sorang-sorang bertemankan es kopi susu.", "tipe": 7},
+        {"teks": "Jantung terus berdebar, overthinking takut bos salahkan aku sekali.", "tipe": 5},
+        {"teks": "Ambil alih ketua, bagi task baru supaya kerja siap lagi efektif.", "tipe": 1}
+      ]
+    },
+    {
+      "pertanyaan": "Keluar notif 'Storage Phone Penuh'. Apa benda kau akan delete dulu?",
+      "jawaban": [
+        {"teks": "Delete ratusan screenshot tak penting yang simpan buat bukti drama dulu.", "tipe": 8},
+        {"teks": "Delete dokumen atau material kerja lama yang dah tak guna.", "tipe": 1},
+        {"teks": "Tak nak delete, mending upgrade langganan iCloud guna Paylater.", "tipe": 4},
+        {"teks": "Biar je sampai phone lag sendiri, malas betul nak pilih-pilih gambar.", "tipe": 3}
+      ]
+    },
+    {
+      "pertanyaan": "Pergi kenduri kahwin sorang-sorang dan tak ada sorang pun orang kau kenal kat situ...",
+      "jawaban": [
+        {"teks": "Duduk kat bucu sambil main phone, acah-acah sibuk reply mesej penting.", "tipe": 6},
+        {"teks": "Terus tegur orang baru, bagi kad bisnes acah-acah buat networking.", "tipe": 1},
+        {"teks": "Fokus pusing makan kat semua pondok lauk sampai kenyang, pastu terus balik.", "tipe": 3},
+        {"teks": "Gelisah, overthinking rasa macam semua orang tengah judge baju kau.", "tipe": 5}
+      ]
+    },
+    {
+      "pertanyaan": "Pukul 4:50 petang (10 minit sebelum balik kerja), tiba-tiba bos ajak meeting...",
+      "jawaban": [
+        {"teks": "Bawa buku nota, ready nak bagi idea bernas supaya nampak pandai.", "tipe": 1},
+        {"teks": "Mencarut dalam hati, pasrah masuk meeting sambil tahan air mata.", "tipe": 7},
+        {"teks": "Join meeting tapi off cam & off mic, sambung baring atas sofa.", "tipe": 3},
+        {"teks": "Spam sticker menangis atau meme sedih dekat group chat member.", "tipe": 8}
+      ]
+    },
+    {
+      "pertanyaan": "Facebook tunjuk 'Memories 10 Tahun Lepas' masa zaman rempit/koyak...",
+      "jawaban": [
+        {"teks": "Terus delete sebab cringe teruk, overthinking takut ada orang nampak.", "tipe": 5},
+        {"teks": "Repost kat IG Story buat bahan gelak dan pancing engagement.", "tipe": 4},
+        {"teks": "Buat tak tahu je, semua orang pun ada masa lalu yang memalukan.", "tipe": 6},
+        {"teks": "Save buat modal sticker WA untuk bahan diri sendiri.", "tipe": 8}
+      ]
+    },
+    {
+      "pertanyaan": "Tengah ikat perut simpan duit, tiba-tiba artis favourite announce konsert!",
+      "jawaban": [
+        {"teks": "Pakai Paylater/Kad Kredit! Bab makan bulan depan fikir kemudian.", "tipe": 4},
+        {"teks": "Tak pergi, lebih baik guna duit tu tambah pelaburan ASB/crypto.", "tipe": 1},
+        {"teks": "Tengok fancam pecah kat TikTok je dari atas katil, percuma.", "tipe": 3},
+        {"teks": "Menangis kat bucu bilik dengar lagu dia sebab tak ada duit nak pergi.", "tipe": 5}
+      ]
+    },
+    {
+      "pertanyaan": "Tengah jalan santai, tiba-tiba jari kelingking kaki tersepak bucu meja...",
+      "jawaban": [
+        {"teks": "Terus sapu minyak angin, meratapi tulang yang makin rapuh.", "tipe": 2},
+        {"teks": "Salahkan alam semesta dan rasa hari ni sial yang amat.", "tipe": 5},
+        {"teks": "Tendang balik meja tu untuk buktikan siapa yang berkuasa.", "tipe": 8},
+        {"teks": "Cuma sebut 'Aduh', usap sikit, lepas tu jalan macam biasa.", "tipe": 6}
+      ]
+    },
+    {
+      "pertanyaan": "Masa kemas baju untuk pergi short trip 2 hari 1 malam...",
+      "jawaban": [
+        {"teks": "Bawa ngam-ngam 2 baju, 2 seluar. Sangat kemas dan efisien.", "tipe": 1},
+        {"teks": "Bawa 10 pasang baju lengkap demi stok gambar OOTD aesthetic.", "tipe": 4},
+        {"teks": "Sumbat je apa-apa baju dalam beg 10 minit sebelum gerak.", "tipe": 3},
+        {"teks": "Separuh beg bagasi tu isi ubat, vitamin, koyok, dan panadol.", "tipe": 2}
+      ]
+    },
+    {
+      "pertanyaan": "Terdengar khabar ex/crush kau couple dengan orang yang jauh beza dari kau...",
+      "jawaban": [
+        {"teks": "Stalk akaun partner baru dia guna akaun fake sampai ke akar umbi.", "tipe": 8},
+        {"teks": "Baguslah, lebih baik aku fokus upgrade diri dan karier biar dia menyesal.", "tipe": 1},
+        {"teks": "Buat puisi sedih atau dengar lagu galau tengah-tengah malam.", "tipe": 5},
+        {"teks": "Terus ajak bestie mengopi tempat mahal semata-mata nak membawang.", "tipe": 4}
+      ]
+    },
+    {
+      "pertanyaan": "Gaya kau main game (Mobile atau PC) tu selalunya macam mana?",
+      "jawaban": [
+        {"teks": "Sangat kompetitif, gila rank, marah-marah kalau teammate noob.", "tipe": 1},
+        {"teks": "Main game rileks tanam sayur (Stardew Valley) lari dari stress kerja.", "tipe": 7},
+        {"teks": "Main game yang tengah viral je supaya boleh join borak dengan member.", "tipe": 4},
+        {"teks": "Sengaja troll, feed musuh, atau kacau teammate sendiri supaya kalah.", "tipe": 8}
+      ]
+    },
+    {
+      "pertanyaan": "Tengah khusyuk kerja/tengok movie, tiba-tiba Wi-Fi rumah mati sejam...",
+      "jawaban": [
+        {"teks": "Terus on personal hotspot dari phone. Masa itu emas!", "tipe": 1},
+        {"teks": "Termenung pandang dinding, tiba-tiba overthink krisis kehidupan.", "tipe": 5},
+        {"teks": "Alasan paling kukuh untuk berhenti siapkan kerja dan pergi tidur.", "tipe": 3},
+        {"teks": "Call customer service Unifi dan terima permohonan maaf mereka dengan pasrah.", "tipe": 6}
+      ]
+    },
+    {
+      "pertanyaan": "Naik LRT / MRT yang tengah padat gila masa waktu balik kerja...",
+      "jawaban": [
+        {"teks": "Berdiri tegak, sambil tu boleh latih otot core dan postur badan.", "tipe": 1},
+        {"teks": "Mata meliar cari seat kosong sebab pinggang dan betis dah nak tercabut.", "tipe": 2},
+        {"teks": "Pakai earphone, pejam mata sambil berdiri, redha jelah kena himpit.", "tipe": 7},
+        {"teks": "Kalau boleh duduk bersila atas lantai memang dah buat. Malas berdiri.", "tipe": 3}
+      ]
+    },
+    {
+      "pertanyaan": "Ada barang perabot kat rumah yang rosak (contoh: paip bocor / pintu bunyi)...",
+      "jawaban": [
+        {"teks": "Buka YouTube, cari tutorial, dan repair sendiri macam pakar.", "tipe": 1},
+        {"teks": "Terus panggil tukang repair. Tak nak serabut dan buang masa.", "tipe": 6},
+        {"teks": "Guna selotip atau getah je, mengharapkan benda tu bertahan selamanya.", "tipe": 8},
+        {"teks": "Biar je benda tu rosak berbulan-bulan sebab malas nak repair.", "tipe": 3}
+      ]
+    },
+    {
+      "pertanyaan": "Alarm pagi bunyi pukul 06:00, padahal kau kena bersiap-siap untuk pergi kerja atau kuliah...",
+      "jawaban": [
+        {"teks": "Snooze setiap 5 minit sampai pukul 07:00, baru panik lari-hari.", "tipe": 3},
+        {"teks": "Terus bangun tegak, push-up 20 kali, dan buat smoothies sihat.", "tipe": 1},
+        {"teks": "Tutup alarm, pasrah kalau lambat atau ponteng. Tidur nombor satu!", "tipe": 7},
+        {"teks": "Bangun pelan-pelan sambil pegang pinggang, sakit urat kumat sebab salah posisi tidur.", "tipe": 2}
+      ]
+    },
+    {
+      "pertanyaan": "Masa kumpul keluarga besar, tiba-tiba makcik atau pakcik tanya 'Bila nak kahwin?' atau 'Kerja mana sekarang?'...",
+      "jawaban": [
+        {"teks": "Senyum kelat, overthinking sepanjang majlis rasa macam produk gagal keluarga.", "tipe": 5},
+        {"teks": "Tanya balik: 'Bila anak Makcik nak bayar hutang kat mak saya?' biar gadoh terus.", "tipe": 8},
+        {"teks": "Jawab dengan tenang dan profesional sambil bagi kad bisnes baru kau.", "tipe": 1},
+        {"teks": "Acah-acah tersedak makanan lepas tu lari pergi tandas sampai majlis habis.", "tipe": 6}
+      ]
+    },
+    {
+      "pertanyaan": "Terlepas hantar chat membawang atau sarkas kat group kerja yang ada bos dan manager...",
+      "jawaban": [
+        {"teks": "Terus 'delete for everyone', tapi jantung berdebar laju, overthinking seminggu.", "tipe": 5},
+        {"teks": "Tak payah delete, terus taip sambungan: 'Maaf bos, sekadar ingatkan fakta kerja.'", "tipe": 8},
+        {"teks": "Taip laju-laju: 'Maaf anak buah main phone', pasrah kalau kena panggil HR esok.", "tipe": 7},
+        {"teks": "Lantaklah, sambung tidur balik. Paling teruk kena buang kerja, cari kerja lain.", "tipe": 3}
+      ]
+    },
+    {
+      "pertanyaan": "Dah beratur panjang gila kat kaunter pasar raya, masa nak bayar baru sedar dompet atau phone tertinggal...",
+      "jawaban": [
+        {"teks": "Muka merah padam, peluh dingin, overthinking takut orang ingat nak menipu.", "tipe": 5},
+        {"teks": "Acah-acah call orang: 'Eh duit tak cukup ke?' pastu perlahan-lahan undur lari.", "tipe": 6},
+        {"teks": "Terus nego pinjam duit dengan orang belakang kaunter pakai jaminan IC.", "tipe": 1},
+        {"teks": "Pasrah tinggalkan barang kat kaunter sambil minta maaf banyak kali.", "tipe": 7}
+      ]
+    },
+    {
+      "pertanyaan": "Rambut salah potong jadi pelik gila, masa tukang gunting tanya: 'Macam mana bro/sis, okay?'",
+      "jawaban": [
+        {"teks": "Cakap 'Cantik, suka sangat', keluar je terus menangis kat dalam kereta/parking.", "tipe": 7},
+        {"teks": "Marah-marah kat situ juga, minta refund, atau sekurang-kurangnya potong free.", "tipe": 8},
+        {"teks": "Tangkap gambar rambut baru, terus buat content TikTok 'Gagal Potong Rambut' bagi dapet views.", "tipe": 4},
+        {"teks": "Pasrah je sambil angguk kepala, nanti tumbuh balik juga. Malas nak gaduh.", "tipe": 6}
+      ]
+    },
+    {
+      "pertanyaan": "Niat hati nak scroll TikTok atau Instagram sekejap sebelum tidur, sekali sedar rupanya...",
+      "jawaban": [
+        {"teks": "Dah pukul 3 pagi, mata pedih, kepala pusing, padahal esok kerja pukul 8.", "tipe": 2},
+        {"teks": "Dah jumpa 5 idea bisnes baru and terus catat kemas kat aplikasi Notion.", "tipe": 1},
+        {"teks": "Terbawa-bawa check out barang tak berguna kat keranjang kuning.", "tipe": 4},
+        {"teks": "Lemas tengok kuota internet habis and esok tak boleh layan lagu jiwang/galau.", "tipe": 7}
+      ]
+    },
+    {
+      "pertanyaan": "Ada panggilan masuk dari nombor tak dikenali (Unknown Number) sampai 3 kali berturut-turut...",
+      "jawaban": [
+        {"teks": "Jantung terus berdebar, panik overthinking takut scammer atau ada musibah.", "tipe": 5},
+        {"teks": "Biarkan phone bunyi sampai mati sendiri, memang takkan angkat nombor asing.", "tipe": 6},
+        {"teks": "Angkat terus, dengar sales tu cakap, lepas tu berdebat sampai sales tu menyampah.", "tipe": 8},
+        {"teks": "Angkat cepat dengan nada profesional, mana tahu tawaran interview kerja idaman.", "tipe": 1}
+      ]
+    },
+    {
+      "pertanyaan": "Diajak join reuni sekolah atau acara buka puasa yang dah plan sebulan lepas...",
+      "jawaban": [
+        {"teks": "Semangat datang pakai baju paling lawa nak tunjuk kejayaan karier sekarang.", "tipe": 4},
+        {"teks": "Hari kejadian bagi alasan sakit atau ada hal kecemasan, padahal saja malas keluar.", "tipe": 3},
+        {"teks": "Datang paling awal, tolong handle tempat dengan menu makanan sekali.", "tipe": 1},
+        {"teks": "Ikut je, tapi kat sana duduk bucu meratapi nasib kawan-kawan semua dah sukses.", "tipe": 7}
+      ]
+    },
+    {
+      "pertanyaan": "Saja-saja naik atas penimbang berat berat badan kat rumah, sekali tengok angka naik mendadak...",
+      "jawaban": [
+        {"teks": "Sekelip mata overthinking, terus cari menu diet ekstrem kat Google.", "tipe": 5},
+        {"teks": "Tak kalut pun, memang sendi dengan lutut kebelakangan ni selalu lenguh tanggung berat.", "tipe": 2},
+        {"teks": "Lantaklah, hidup sekali je, mending sambung order terang bulan coklat keju.", "tipe": 3},
+        {"teks": "Terus buat jadual kalori defisit and workout ketat bermula jam ini juga.", "tipe": 1}
+      ]
+    },
+    {
+      "pertanyaan": "Beli baju online, bila barang sampai and try rupanya ketat atau kecil sangat...",
+      "jawaban": [
+        {"teks": "Buat video unboxing marah-marah, bagi rating bintang 1 kat kedai tu.", "tipe": 8},
+        {"teks": "Simpan je dalam almari, buat motivasi nak kurus (tapi tak pernah menjadi).", "tipe": 3},
+        {"teks": "Terus letak kat pre-loved atau jual kat member pejabat biar dapat untung sikit.", "tipe": 1},
+        {"teks": "Menangis meratapi badan makin lebar, overthinking pasal lemak.", "tipe": 5}
+      ]
+    },
+    {
+      "pertanyaan": "Belanja bulanan kat supermarket, niat asal cuma nak beli sabun basuh pinggan sebotol...",
+      "jawaban": [
+        {"teks": "Beli ngam-ngam ikut catatan list belanja asal yang dah dibajetkan.", "tipe": 1},
+        {"teks": "Keluar supermarket bawa troli penuh jajan, skincare viral, dan barang diskaun.", "tipe": 4},
+        {"teks": "Mager nak pusing rak, mending jastip atau order online je dari atas katil.", "tipe": 3},
+        {"teks": "Overthinking depan rak sampai 20 minit semata-mata nak banding harga beza 20 sen.", "tipe": 5}
+      ]
+    },
+    {
+      "pertanyaan": "Keadaan meja kerja atau bilik tidur kau sekarang kalau orang lain tengok atau nilai...",
+      "jawaban": [
+        {"teks": "Sangat kemas, aesthetic, minimalist, macam bilik contoh kat Pinterest.", "tipe": 1},
+        {"teks": "Penuh tumpukan koyok, minyak angin, suplemen sendi, dan vitamin.", "tipe": 2},
+        {"teks": "Bersepah gila macam kapal pecah, tapi peliknya kau tahu kat mana setiap barang.", "tipe": 3},
+        {"teks": "Penuh plastik jajan dan cawan kopi, dah rupa macam bilik hacker tegar.", "tipe": 8}
+      ]
+    },
+    {
+      "pertanyaan": "Diajak lepak kat kafe hits dengan member, padahal duit akhir bulan tengah nazak...",
+      "jawaban": [
+        {"teks": "Tetap gas ikut demi gengsi dan update IG Story, masalah poket kering fikir kendian.", "tipe": 4},
+        {"teks": "Tolak dengan jujur dan santai: 'Tengah sengkek lah, mending lepak rumah aku je.'", "tipe": 6},
+        {"teks": "Ikut datang tapi order teh ais paling murah sambil buat muka kesian.", "tipe": 7},
+        {"teks": "Datang, makan paling banyak, masa nak bayar acah pergi toilet atau lupa bawa dompet.", "tipe": 8}
+      ]
+    },
+    {
+      "pertanyaan": "Tengah syok layan wayang yang kau dah lama tunggu, sekali tengah cerita kebelet kencing parah...",
+      "jawaban": [
+        {"teks": "Tahan sehabis boleh sebab tak nak terlepas plot penting, melatih fokus katanya.", "tipe": 1},
+        {"teks": "Overthinking sepanjang baki cerita, takut pundi kencing pecah atau dapat penyakit.", "tipe": 5},
+        {"teks": "Terus keluar pergi tandas dengan tenang, kalau terlepas cerita balik nanti baca sinopsis.", "tipe": 6},
+        {"teks": "Keluar tandas sambil pegang pinggang, menyesal sebelum masuk tadi minum es kopi literan.", "tipe": 2}
+      ]
+    },
+    {
+      "pertanyaan": "Google Maps tiba-tiba hantar ikut jalan shortcut lalu kawasan kubur atau jalan tanah merah sempit malam-malam...",
+      "jawaban": [
+        {"teks": "Peluh dingin, meremang, overthinking takut kena sorok hantu atau kena samun.", "tipe": 5},
+        {"teks": "Tekan minyak meluncur laju sambil hon kuat-kuat biar hantu pun terkejut sekali.", "tipe": 8},
+        {"teks": "Pusing balik dengan tenang tanpa panik, cari jalan besar lain yang lebih selamat.", "tipe": 6},
+        {"teks": "Pasrah ikut je jalan tu sambil doa harap kereta atau motor tak pancit/rosak tengah jalan.", "tipe": 7}
+      ]
+    },
+    {
+      "pertanyaan": "Beli barang elektronik atau perabot rumah baru yang kena pasang sendiri secara DIY...",
+      "jawaban": [
+        {"teks": "Baca buku manual sehelai demi sehelai dengan teliti sebelum mula pasang.", "tipe": 1},
+        {"teks": "Tak payah pasang, biar tergeletak dalam kotak sampai ada orang sudi tolong setelkan.", "tipe": 3},
+        {"teks": "Terus pasang guna insting, skru lebih banyak tak apa janji barang tu berdiri tegak.", "tipe": 8},
+        {"teks": "Baru nak angkat kotak, pinggang dah bunyi 'prap' dan sakit urat terus kumat.", "tipe": 2}
+      ]
+    },
+    {
+      "pertanyaan": "Bila hari Ahad malam tiba dan kau sedar esok dah kena hadap hari Isnin...",
+      "jawaban": [
+        {"teks": "Overthinking fikir timbunan kerja esok sampai tak boleh tidur semalaman.", "tipe": 5},
+        {"teks": "Meratapi nasib kat bucu katil, pelik kenapa hujung minggu rasa sekejap sangat.", "tipe": 7},
+        {"teks": "Lantaklah, enjoy malam ni layan movie sampai subuh, esok Isnin ambil MC.", "tipe": 3},
+        {"teks": "Tidur pukul 9 malam, set minda dengan afirmasi positif untuk kerja esok pagi.", "tipe": 1}
+      ]
+    },
+    {
+      "pertanyaan": "Dapat email atau mesej berisi kritik pedas yang condemn hasil kerja atau kedai kau...",
+      "jawaban": [
+        {"teks": "Analisis kritik secara objektif, jadikan ulasan untuk penambahbaikan masa depan.", "tipe": 1},
+        {"teks": "Balas dengan ayat sarkas kaw-kaw biar mental yang mengkritik tu pulak koyak.", "tipe": 8},
+        {"teks": "Terus down, overthinking seharian fikir 'aku ni memang tak berguna ke?'.", "tipe": 5},
+        {"teks": "Baca sekali imbas, letak phone, sambung makan tengahari. Anggap macam angin lalu.", "tipe": 6}
+      ]
+    },
+    {
+      "pertanyaan": "Masa tengah boring gila hujung minggu dan tak ada plan nak keluar rumah langsung...",
+      "jawaban": [
+        {"teks": "Seharian baring atas katil, posisi tidur tak berubah dari pagi sampai ke petang.", "tipe": 3},
+        {"teks": "Kemas rumah total, urus kewangan, dan buat to-do list untuk minggu depan.", "tipe": 1},
+        {"teks": "Saja buat video 'A Day in My Life' versi aesthetic padahal meraput dalam bilik je.", "tipe": 4},
+        {"teks": "Niat nak produktif, baru duduk sekejap badan dah lenguh, sudahnya tidur balik tepek koyok.", "tipe": 2}
+      ]
+    },
+    {
+      "pertanyaan": "Tengah jalan kat tempat awam, tiba-tiba ada orang lambai-lambai kat arah kau sakan...",
+      "jawaban": [
+        {"teks": "Balas lambai sekali sambil senyum, bila dah dekat baru perasan dia lambaikan orang belakang kau.", "tipe": 5},
+        {"teks": "Acah tak nampak, sambung layan phone atau buat muka ketat supaya tak segan.", "tipe": 6},
+        {"teks": "Sengaja pergi kat dia terus ajak high-five atau peluk biar dia pulak pening fikir siapa kau.", "tipe": 8},
+        {"teks": "Terus tunduk, acah-acah ikat tali kasut supaya tak payah eye contact/interaksi.", "tipe": 7}
       ]
     }
   ]
